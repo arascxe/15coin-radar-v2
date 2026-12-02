@@ -1,8 +1,8 @@
 {
   "schema": "radar-v2-economic-fusion-research-1",
-  "created_utc": "2026-12-02T10:32:43.356203+00:00",
-  "run_id": "f845dd14960a848f6c",
-  "asof_ms": 1796207550924,
+  "created_utc": "2026-12-02T14:24:50.611638+00:00",
+  "run_id": "76cb744e2d3e781d2b",
+  "asof_ms": 1796221479302,
   "previous_sample_ms": null,
   "coin_count": 15,
   "strong_alert_count": 0,
@@ -19,7 +19,9 @@
         "status": "NOT_CORROBORATED_UNKNOWN"
       },
       "ignition_path": {
-        "sample_buy_dominant_venues": [],
+        "sample_buy_dominant_venues": [
+          "mexc"
+        ],
         "snapshot_ask_thinner_venues": [],
         "both_in_same_venue": [],
         "independent_research_trigger": false,
@@ -29,24 +31,24 @@
         {
           "coin": "ON",
           "venue": "gate",
-          "trades_recent": "SELL_DOMINANT_SAMPLE",
-          "ask_depth_change": "UNKNOWN",
-          "liquidity_not_proven_withdrawn": true,
-          "trade_tape_incomplete": true,
-          "book_snapshot_interval_minutes": null,
-          "observed_trades": 15,
-          "observed_buy_fraction": "0.0448"
-        },
-        {
-          "coin": "ON",
-          "venue": "mexc",
           "trades_recent": "MIXED_SAMPLE",
           "ask_depth_change": "UNKNOWN",
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
           "book_snapshot_interval_minutes": null,
+          "observed_trades": 80,
+          "observed_buy_fraction": "0.3601"
+        },
+        {
+          "coin": "ON",
+          "venue": "mexc",
+          "trades_recent": "BUY_DOMINANT_SAMPLE",
+          "ask_depth_change": "UNKNOWN",
+          "liquidity_not_proven_withdrawn": true,
+          "trade_tape_incomplete": true,
+          "book_snapshot_interval_minutes": null,
           "observed_trades": 6,
-          "observed_buy_fraction": "0.5282"
+          "observed_buy_fraction": "0.7667"
         }
       ],
       "price_volume_confirmation": {
@@ -54,82 +56,82 @@
         "markets": [
           {
             "venue": "gate",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 3.0617,
-              "rvol_1h": 0.8677,
-              "higher_lows": false,
+              "rvol_15m": 0.4982,
+              "rvol_1h": 0.4112,
+              "higher_lows": true,
               "last_three_10m_lows": [
-                0.09339,
-                0.09349,
-                0.09312
+                0.10168,
+                0.10199,
+                0.1029
               ],
-              "range_compression": 1.2552,
+              "range_compression": 1.129,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": -0.2774,
-              "volume_price_response_pct_per_1000_quote": -0.352613,
-              "volatility_expansion_ratio": 0.7255,
+              "return_15m_pct": 1.2898,
+              "volume_price_response_pct_per_1000_quote": 0.281436,
+              "volatility_expansion_ratio": 0.9167,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "mexc",
-            "latest_minute_ms": 1796055300000,
+            "latest_minute_ms": 1796109300000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 2.49,
-              "rvol_1h": 1.2365,
-              "higher_lows": true,
+              "rvol_15m": 3.0247,
+              "rvol_1h": 1.815,
+              "higher_lows": false,
               "last_three_10m_lows": [
-                0.09198,
-                0.09201,
-                0.09309
+                0.10045,
+                0.10018,
+                0.10029
               ],
-              "range_compression": 4.6221,
+              "range_compression": 1.7692,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 1.9231,
-              "volume_price_response_pct_per_1000_quote": 1.589823,
-              "volatility_expansion_ratio": 2.6172,
+              "return_15m_pct": 2.3223,
+              "volume_price_response_pct_per_1000_quote": 1.13054,
+              "volatility_expansion_ratio": 1.2226,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "binance_alpha",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.0,
-              "rvol_1h": 0.3833,
-              "higher_lows": false,
+              "rvol_15m": 0.9237,
+              "rvol_1h": 0.5083,
+              "higher_lows": true,
               "last_three_10m_lows": [
-                0.09360457,
-                0.09360457,
-                0.09360457
+                0.10185235,
+                0.10230363,
+                0.10302674
               ],
-              "range_compression": 0.0,
+              "range_compression": 1.5708,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.0,
-              "volume_price_response_pct_per_1000_quote": null,
-              "volatility_expansion_ratio": 0.0,
+              "return_15m_pct": 1.3086,
+              "volume_price_response_pct_per_1000_quote": 0.923407,
+              "volatility_expansion_ratio": 0.6533,
               "volume_is_not_taker_buy_pressure": true
             }
           }
         ],
         "cross_venue_close_dispersion": {
           "status": "MATCHED_MINUTE_RESEARCH_ONLY",
-          "minute_ms": 1796079480000,
+          "minute_ms": 1796133480000,
           "matched_venues": 2,
-          "max_min_close_difference_pct": 0.1547,
+          "max_min_close_difference_pct": 0.017,
           "warning": "SYMBOL_IDENTITY_UNVERIFIED; CANDLE_DIFFERENCE_NOT_EXECUTABLE_BID_ASK"
         },
         "strong_alert": false,
@@ -153,9 +155,7 @@
         "status": "NOT_CORROBORATED_UNKNOWN"
       },
       "ignition_path": {
-        "sample_buy_dominant_venues": [
-          "gate"
-        ],
+        "sample_buy_dominant_venues": [],
         "snapshot_ask_thinner_venues": [],
         "both_in_same_venue": [],
         "independent_research_trigger": false,
@@ -165,33 +165,35 @@
         {
           "coin": "DOS",
           "venue": "gate",
-          "trades_recent": "BUY_DOMINANT_SAMPLE",
+          "trades_recent": "MIXED_SAMPLE",
           "ask_depth_change": "UNKNOWN",
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
           "book_snapshot_interval_minutes": null,
-          "observed_trades": 4,
-          "observed_buy_fraction": "1.0000"
+          "observed_trades": 11,
+          "observed_buy_fraction": "0.5978"
         },
         {
           "coin": "DOS",
           "venue": "mexc",
+          "trades_recent": "MIXED_SAMPLE",
+          "ask_depth_change": "UNKNOWN",
+          "liquidity_not_proven_withdrawn": true,
+          "trade_tape_incomplete": true,
+          "book_snapshot_interval_minutes": null,
+          "observed_trades": 16,
+          "observed_buy_fraction": "0.5958"
+        },
+        {
+          "coin": "DOS",
+          "venue": "bitget",
           "trades_recent": "SELL_DOMINANT_SAMPLE",
           "ask_depth_change": "UNKNOWN",
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
           "book_snapshot_interval_minutes": null,
-          "observed_trades": 6,
-          "observed_buy_fraction": "0.3122"
-        },
-        {
-          "coin": "DOS",
-          "venue": "bitget",
-          "trades_recent": "UNKNOWN",
-          "ask_depth_change": "UNKNOWN",
-          "liquidity_not_proven_withdrawn": true,
-          "trade_tape_incomplete": true,
-          "book_snapshot_interval_minutes": null
+          "observed_trades": 8,
+          "observed_buy_fraction": "0.1389"
         }
       ],
       "price_volume_confirmation": {
@@ -199,145 +201,145 @@
         "markets": [
           {
             "venue": "okx",
-            "latest_minute_ms": 1795345080000,
+            "latest_minute_ms": 1795350480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.6249,
-              "rvol_1h": 1.1934,
+              "rvol_15m": 3.3282,
+              "rvol_1h": 0.7237,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.1418,
-                0.1418,
-                0.1426
+                0.14,
+                0.1404,
+                0.1389
               ],
-              "range_compression": 0.4825,
+              "range_compression": 1.781,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": -0.1401,
-              "volume_price_response_pct_per_1000_quote": -0.022614,
-              "volatility_expansion_ratio": 0.7,
+              "return_15m_pct": -0.7835,
+              "volume_price_response_pct_per_1000_quote": -0.056985,
+              "volatility_expansion_ratio": 1.489,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "gate",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 1.2558,
-              "rvol_1h": 0.2678,
+              "rvol_15m": 4.7758,
+              "rvol_1h": 1.0542,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.07201,
-                0.07199,
-                0.07204
+                0.0738,
+                0.07379,
+                0.07372
               ],
-              "range_compression": 0.3445,
+              "range_compression": 0.9644,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": -0.0554,
-              "volume_price_response_pct_per_1000_quote": -0.40512,
-              "volatility_expansion_ratio": 0.7095,
+              "return_15m_pct": -0.2166,
+              "volume_price_response_pct_per_1000_quote": -0.033935,
+              "volatility_expansion_ratio": 0.71,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "kucoin",
-            "latest_minute_ms": 1796111640000,
+            "latest_minute_ms": 1796171640000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.0,
-              "rvol_1h": 0.6704,
+              "rvol_15m": 0.1144,
+              "rvol_1h": 1.3024,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.0719,
-                0.0722,
-                0.0722
+                0.0713,
+                0.0715,
+                0.0713
               ],
-              "range_compression": 0.0,
+              "range_compression": 1.0004,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.0,
-              "volume_price_response_pct_per_1000_quote": null,
-              "volatility_expansion_ratio": 0.0,
+              "return_15m_pct": -0.2797,
+              "volume_price_response_pct_per_1000_quote": -4.413072,
+              "volatility_expansion_ratio": 0.9578,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "mexc",
-            "latest_minute_ms": 1796055300000,
+            "latest_minute_ms": 1796109300000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.6642,
-              "rvol_1h": 0.4997,
+              "rvol_15m": 1.3112,
+              "rvol_1h": 0.2989,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.0686,
-                0.06857,
-                0.06855
+                0.07169,
+                0.07171,
+                0.0716
               ],
-              "range_compression": 1.2276,
+              "range_compression": 0.6508,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.8307,
-              "volume_price_response_pct_per_1000_quote": 0.882625,
-              "volatility_expansion_ratio": 1.4741,
+              "return_15m_pct": 0.0,
+              "volume_price_response_pct_per_1000_quote": 0.0,
+              "volatility_expansion_ratio": 0.8874,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "bitget",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 140.249,
-              "rvol_1h": 13.8107,
+              "rvol_15m": 0.1414,
+              "rvol_1h": 1.8358,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.0724,
-                0.0724,
-                0.072
+                0.0737,
+                0.0737,
+                0.0737
               ],
-              "range_compression": 1.1372,
+              "range_compression": 0.6009,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": -0.2762,
-              "volume_price_response_pct_per_1000_quote": -0.046644,
-              "volatility_expansion_ratio": 1.5083,
+              "return_15m_pct": -0.4054,
+              "volume_price_response_pct_per_1000_quote": -2.050579,
+              "volatility_expansion_ratio": 0.7627,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "binance_alpha",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.0035,
-              "rvol_1h": 271.7502,
-              "higher_lows": true,
+              "rvol_15m": 1.7279,
+              "rvol_1h": 0.478,
+              "higher_lows": false,
               "last_three_10m_lows": [
-                0.07217302,
-                0.07217303,
-                0.07218324
+                0.07396622,
+                0.07389155,
+                0.07383
               ],
-              "range_compression": 0.0,
+              "range_compression": 0.9643,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.0141,
-              "volume_price_response_pct_per_1000_quote": 2.263847,
-              "volatility_expansion_ratio": 0.0253,
+              "return_15m_pct": -0.1842,
+              "volume_price_response_pct_per_1000_quote": -0.089336,
+              "volatility_expansion_ratio": 0.8042,
               "volume_is_not_taker_buy_pressure": true
             }
           }
@@ -392,8 +394,8 @@
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
           "book_snapshot_interval_minutes": null,
-          "observed_trades": 5,
-          "observed_buy_fraction": "0.7480"
+          "observed_trades": 6,
+          "observed_buy_fraction": "0.6926"
         }
       ],
       "price_volume_confirmation": {
@@ -401,97 +403,97 @@
         "markets": [
           {
             "venue": "gate",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.3933,
-              "rvol_1h": 0.8005,
+              "rvol_15m": 4.2415,
+              "rvol_1h": 3.8682,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.016,
-                0.016004,
-                0.015997
+                0.018889,
+                0.017573,
+                0.018838
               ],
-              "range_compression": 0.7577,
+              "range_compression": 2.4117,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.0312,
-              "volume_price_response_pct_per_1000_quote": 0.10417,
-              "volatility_expansion_ratio": 0.4662,
+              "return_15m_pct": 1.1747,
+              "volume_price_response_pct_per_1000_quote": 0.034721,
+              "volatility_expansion_ratio": 1.1396,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "kucoin",
-            "latest_minute_ms": 1796111640000,
+            "latest_minute_ms": 1796171640000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.2508,
-              "rvol_1h": 5.4167,
-              "higher_lows": true,
+              "rvol_15m": 2.3355,
+              "rvol_1h": 2.1753,
+              "higher_lows": false,
               "last_three_10m_lows": [
-                0.01653,
-                0.01666,
-                0.01667
+                0.01742,
+                0.01576,
+                0.01609
               ],
-              "range_compression": 0.0994,
+              "range_compression": 2.4929,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.06,
-              "volume_price_response_pct_per_1000_quote": 1.203369,
-              "volatility_expansion_ratio": 0.0671,
+              "return_15m_pct": -0.2433,
+              "volume_price_response_pct_per_1000_quote": -0.060208,
+              "volatility_expansion_ratio": 0.8798,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "mexc",
-            "latest_minute_ms": 1796055300000,
+            "latest_minute_ms": 1796109300000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.5308,
-              "rvol_1h": 0.9345,
-              "higher_lows": false,
+              "rvol_15m": 1.9032,
+              "rvol_1h": 0.383,
+              "higher_lows": true,
               "last_three_10m_lows": [
-                0.015949,
-                0.015832,
-                0.015835
+                0.01628,
+                0.016452,
+                0.016582
               ],
-              "range_compression": 0.6057,
+              "range_compression": 1.2978,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": -0.1568,
-              "volume_price_response_pct_per_1000_quote": -0.326764,
-              "volatility_expansion_ratio": 0.4246,
+              "return_15m_pct": 0.7902,
+              "volume_price_response_pct_per_1000_quote": 1.004606,
+              "volatility_expansion_ratio": 1.0821,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "binance_alpha",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.6501,
-              "rvol_1h": 0.0154,
+              "rvol_15m": 0.3548,
+              "rvol_1h": 1.8293,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.01606246,
-                0.01606246,
-                0.01607629
+                0.01886332,
+                0.01855772,
+                0.01892287
               ],
-              "range_compression": null,
+              "range_compression": 1.1475,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.0861,
-              "volume_price_response_pct_per_1000_quote": 6.873106,
-              "volatility_expansion_ratio": 0.207,
+              "return_15m_pct": 0.6666,
+              "volume_price_response_pct_per_1000_quote": 0.099468,
+              "volatility_expansion_ratio": 1.4149,
               "volume_is_not_taker_buy_pressure": true
             }
           }
@@ -535,8 +537,8 @@
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
           "book_snapshot_interval_minutes": null,
-          "observed_trades": 15,
-          "observed_buy_fraction": "0.0126"
+          "observed_trades": 34,
+          "observed_buy_fraction": "0.0819"
         }
       ],
       "price_volume_confirmation": {
@@ -544,58 +546,58 @@
         "markets": [
           {
             "venue": "bitget",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.9823,
-              "rvol_1h": 1.0487,
+              "rvol_15m": 0.7961,
+              "rvol_1h": 0.8754,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.026837,
-                0.026827,
-                0.026817
+                0.027553,
+                0.027468,
+                0.027451
               ],
-              "range_compression": 1.2924,
+              "range_compression": 0.3813,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.4953,
-              "volume_price_response_pct_per_1000_quote": 0.014923,
-              "volatility_expansion_ratio": 1.1645,
+              "return_15m_pct": -0.0545,
+              "volume_price_response_pct_per_1000_quote": -0.0017,
+              "volatility_expansion_ratio": 0.5317,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "binance_alpha",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.224,
-              "rvol_1h": 0.8581,
+              "rvol_15m": 0.4289,
+              "rvol_1h": 0.8263,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.02683855,
-                0.02684366,
-                0.02683225
+                0.02755397,
+                0.02743892,
+                0.02742625
               ],
-              "range_compression": 1.2064,
+              "range_compression": 0.344,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.4761,
-              "volume_price_response_pct_per_1000_quote": 1.287295,
-              "volatility_expansion_ratio": 0.8848,
+              "return_15m_pct": -0.0817,
+              "volume_price_response_pct_per_1000_quote": -0.042856,
+              "volatility_expansion_ratio": 0.3203,
               "volume_is_not_taker_buy_pressure": true
             }
           }
         ],
         "cross_venue_close_dispersion": {
           "status": "MATCHED_MINUTE_RESEARCH_ONLY",
-          "minute_ms": 1796079480000,
+          "minute_ms": 1796133480000,
           "matched_venues": 2,
-          "max_min_close_difference_pct": 0.0465,
+          "max_min_close_difference_pct": 0.1218,
           "warning": "SYMBOL_IDENTITY_UNVERIFIED; CANDLE_DIFFERENCE_NOT_EXECUTABLE_BID_ASK"
         },
         "strong_alert": false,
@@ -619,9 +621,7 @@
         "status": "NOT_CORROBORATED_UNKNOWN"
       },
       "ignition_path": {
-        "sample_buy_dominant_venues": [
-          "mexc"
-        ],
+        "sample_buy_dominant_venues": [],
         "snapshot_ask_thinner_venues": [],
         "both_in_same_venue": [],
         "independent_research_trigger": false,
@@ -636,30 +636,28 @@
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
           "book_snapshot_interval_minutes": null,
-          "observed_trades": 80,
-          "observed_buy_fraction": "0.1434"
+          "observed_trades": 3,
+          "observed_buy_fraction": "0.0000"
         },
         {
           "coin": "LIGHT",
           "venue": "mexc",
-          "trades_recent": "BUY_DOMINANT_SAMPLE",
+          "trades_recent": "MIXED_SAMPLE",
           "ask_depth_change": "UNKNOWN",
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
           "book_snapshot_interval_minutes": null,
-          "observed_trades": 7,
-          "observed_buy_fraction": "0.7067"
+          "observed_trades": 8,
+          "observed_buy_fraction": "0.5768"
         },
         {
           "coin": "LIGHT",
           "venue": "bitget",
-          "trades_recent": "SELL_DOMINANT_SAMPLE",
+          "trades_recent": "UNKNOWN",
           "ask_depth_change": "UNKNOWN",
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
-          "book_snapshot_interval_minutes": null,
-          "observed_trades": 26,
-          "observed_buy_fraction": "0.1810"
+          "book_snapshot_interval_minutes": null
         }
       ],
       "price_volume_confirmation": {
@@ -667,121 +665,121 @@
         "markets": [
           {
             "venue": "gate",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.5649,
-              "rvol_1h": 1.481,
+              "rvol_15m": 3.1002,
+              "rvol_1h": 0.6555,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.26159,
-                0.26553,
-                0.25768
+                0.26852,
+                0.23494,
+                0.25576
               ],
-              "range_compression": 1.0732,
+              "range_compression": 2.7254,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": -1.147,
-              "volume_price_response_pct_per_1000_quote": -0.125627,
-              "volatility_expansion_ratio": 0.5604,
+              "return_15m_pct": -3.5345,
+              "volume_price_response_pct_per_1000_quote": -0.118113,
+              "volatility_expansion_ratio": 0.6947,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "kucoin",
-            "latest_minute_ms": 1796111640000,
+            "latest_minute_ms": 1796171640000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.3909,
-              "rvol_1h": 0.6419,
-              "higher_lows": false,
+              "rvol_15m": 0.0003,
+              "rvol_1h": 3.0378,
+              "higher_lows": true,
               "last_three_10m_lows": [
-                0.2676,
-                0.2656,
-                0.2726
+                0.2529,
+                0.2531,
+                0.2555
               ],
-              "range_compression": 2.1787,
+              "range_compression": 2.2917,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 2.95,
-              "volume_price_response_pct_per_1000_quote": 4.656597,
-              "volatility_expansion_ratio": 1.5042,
+              "return_15m_pct": 0.9482,
+              "volume_price_response_pct_per_1000_quote": 3373.925642,
+              "volatility_expansion_ratio": 1.1783,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "mexc",
-            "latest_minute_ms": 1796055300000,
+            "latest_minute_ms": 1796109300000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.7912,
-              "rvol_1h": 1.1958,
-              "higher_lows": true,
+              "rvol_15m": 0.8987,
+              "rvol_1h": 0.8917,
+              "higher_lows": false,
               "last_three_10m_lows": [
-                0.2265,
-                0.2282,
-                0.2285
+                0.2756,
+                0.266,
+                0.2656
               ],
-              "range_compression": 2.0978,
+              "range_compression": 0.4848,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 2.454,
-              "volume_price_response_pct_per_1000_quote": 3.868119,
-              "volatility_expansion_ratio": 1.4386,
+              "return_15m_pct": -1.8443,
+              "volume_price_response_pct_per_1000_quote": -1.241049,
+              "volatility_expansion_ratio": 0.699,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "bitget",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.2464,
-              "rvol_1h": 0.9161,
-              "higher_lows": true,
+              "rvol_15m": 1.5228,
+              "rvol_1h": 0.4332,
+              "higher_lows": false,
               "last_three_10m_lows": [
-                0.25789,
-                0.26296,
-                0.26645
+                0.26895,
+                0.25921,
+                0.2558
               ],
-              "range_compression": 0.3263,
+              "range_compression": 0.948,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": -1.2079,
-              "volume_price_response_pct_per_1000_quote": -0.124199,
-              "volatility_expansion_ratio": 0.5974,
+              "return_15m_pct": -3.9607,
+              "volume_price_response_pct_per_1000_quote": -0.520735,
+              "volatility_expansion_ratio": 0.7186,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "binance_alpha",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 1.1477,
-              "rvol_1h": 0.917,
+              "rvol_15m": 4.1738,
+              "rvol_1h": 1.1724,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.26171188,
-                0.26626245,
-                0.26623069
+                0.26885952,
+                0.25919274,
+                0.25574228
               ],
-              "range_compression": 0.4193,
+              "range_compression": 0.9634,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": -1.4626,
-              "volume_price_response_pct_per_1000_quote": -0.090157,
-              "volatility_expansion_ratio": 0.6577,
+              "return_15m_pct": -4.2996,
+              "volume_price_response_pct_per_1000_quote": -0.148535,
+              "volatility_expansion_ratio": 0.9143,
               "volume_is_not_taker_buy_pressure": true
             }
           }
@@ -825,19 +823,19 @@
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
           "book_snapshot_interval_minutes": null,
-          "observed_trades": 7,
-          "observed_buy_fraction": "0.6102"
+          "observed_trades": 6,
+          "observed_buy_fraction": "0.3806"
         },
         {
           "coin": "APR",
           "venue": "bitget",
-          "trades_recent": "SELL_DOMINANT_SAMPLE",
+          "trades_recent": "MIXED_SAMPLE",
           "ask_depth_change": "UNKNOWN",
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
           "book_snapshot_interval_minutes": null,
-          "observed_trades": 13,
-          "observed_buy_fraction": "0.3253"
+          "observed_trades": 19,
+          "observed_buy_fraction": "0.6412"
         }
       ],
       "price_volume_confirmation": {
@@ -845,82 +843,82 @@
         "markets": [
           {
             "venue": "mexc",
-            "latest_minute_ms": 1796055300000,
+            "latest_minute_ms": 1796109300000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.9715,
-              "rvol_1h": 1.1281,
-              "higher_lows": false,
+              "rvol_15m": 0.9682,
+              "rvol_1h": 1.0041,
+              "higher_lows": true,
               "last_three_10m_lows": [
-                0.02917,
-                0.02914,
-                0.02911
+                0.02983,
+                0.03001,
+                0.03004
               ],
-              "range_compression": 0.8826,
+              "range_compression": 0.7893,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.1715,
-              "volume_price_response_pct_per_1000_quote": 0.239369,
-              "volatility_expansion_ratio": 1.3093,
+              "return_15m_pct": 0.0663,
+              "volume_price_response_pct_per_1000_quote": 0.109712,
+              "volatility_expansion_ratio": 1.5612,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "bitget",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.5424,
-              "rvol_1h": 2.8559,
+              "rvol_15m": 1.1756,
+              "rvol_1h": 1.0546,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.02978,
-                0.03011,
-                0.02997
+                0.02979,
+                0.02983,
+                0.02981
               ],
-              "range_compression": 0.6886,
+              "range_compression": 1.1649,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": -0.727,
-              "volume_price_response_pct_per_1000_quote": -0.875636,
-              "volatility_expansion_ratio": 0.5819,
+              "return_15m_pct": 0.1673,
+              "volume_price_response_pct_per_1000_quote": 0.044011,
+              "volatility_expansion_ratio": 0.591,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "binance_alpha",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.7565,
-              "rvol_1h": 3.6641,
+              "rvol_15m": 1.9409,
+              "rvol_1h": 0.6416,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.02979631,
-                0.03011821,
-                0.03000729
+                0.02981322,
+                0.02985492,
+                0.0298194
               ],
-              "range_compression": 0.5113,
+              "range_compression": 1.7907,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": -0.8793,
-              "volume_price_response_pct_per_1000_quote": -0.869146,
-              "volatility_expansion_ratio": 0.454,
+              "return_15m_pct": 0.1828,
+              "volume_price_response_pct_per_1000_quote": 0.072009,
+              "volatility_expansion_ratio": 2.438,
               "volume_is_not_taker_buy_pressure": true
             }
           }
         ],
         "cross_venue_close_dispersion": {
           "status": "MATCHED_MINUTE_RESEARCH_ONLY",
-          "minute_ms": 1796079480000,
+          "minute_ms": 1796133480000,
           "matched_venues": 2,
-          "max_min_close_difference_pct": 0.109,
+          "max_min_close_difference_pct": 0.0334,
           "warning": "SYMBOL_IDENTITY_UNVERIFIED; CANDLE_DIFFERENCE_NOT_EXECUTABLE_BID_ASK"
         },
         "strong_alert": false,
@@ -944,9 +942,7 @@
         "status": "NOT_CORROBORATED_UNKNOWN"
       },
       "ignition_path": {
-        "sample_buy_dominant_venues": [
-          "mexc"
-        ],
+        "sample_buy_dominant_venues": [],
         "snapshot_ask_thinner_venues": [],
         "both_in_same_venue": [],
         "independent_research_trigger": false,
@@ -965,13 +961,13 @@
         {
           "coin": "IN",
           "venue": "mexc",
-          "trades_recent": "BUY_DOMINANT_SAMPLE",
+          "trades_recent": "SELL_DOMINANT_SAMPLE",
           "ask_depth_change": "UNKNOWN",
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
           "book_snapshot_interval_minutes": null,
-          "observed_trades": 7,
-          "observed_buy_fraction": "0.6613"
+          "observed_trades": 6,
+          "observed_buy_fraction": "0.2954"
         },
         {
           "coin": "IN",
@@ -988,121 +984,121 @@
         "markets": [
           {
             "venue": "gate",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.0,
-              "rvol_1h": 0.3678,
+              "rvol_15m": 6.812,
+              "rvol_1h": 1.3551,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.02077,
-                0.02073,
-                0.02074
+                0.02099,
+                0.02088,
+                0.02081
               ],
-              "range_compression": 0.8826,
+              "range_compression": 1.4278,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.4822,
-              "volume_price_response_pct_per_1000_quote": null,
-              "volatility_expansion_ratio": 0.7909,
+              "return_15m_pct": -0.1433,
+              "volume_price_response_pct_per_1000_quote": -0.331538,
+              "volatility_expansion_ratio": 1.1284,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "kucoin",
-            "latest_minute_ms": 1796111640000,
+            "latest_minute_ms": 1796171640000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.0,
-              "rvol_1h": 0.1047,
+              "rvol_15m": null,
+              "rvol_1h": null,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.02108,
-                0.02108,
-                0.02108
+                0.02102,
+                0.02102,
+                0.02102
               ],
               "range_compression": null,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
               "return_15m_pct": 0.0,
               "volume_price_response_pct_per_1000_quote": null,
-              "volatility_expansion_ratio": 0.0,
+              "volatility_expansion_ratio": null,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "mexc",
-            "latest_minute_ms": 1796055300000,
+            "latest_minute_ms": 1796109300000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.5216,
-              "rvol_1h": 1.3548,
+              "rvol_15m": 0.4998,
+              "rvol_1h": 0.9313,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.02035,
-                0.02035,
-                0.02031
+                0.02096,
+                0.02093,
+                0.02098
               ],
-              "range_compression": 1.3152,
+              "range_compression": 0.3037,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.1461,
-              "volume_price_response_pct_per_1000_quote": 0.421631,
-              "volatility_expansion_ratio": 1.1517,
+              "return_15m_pct": 0.0476,
+              "volume_price_response_pct_per_1000_quote": 0.162135,
+              "volatility_expansion_ratio": 0.3755,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "bitget",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.3215,
-              "rvol_1h": 0.4738,
+              "rvol_15m": 3.8213,
+              "rvol_1h": 1.7707,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.02095,
-                0.02071,
-                0.02071
+                0.02101,
+                0.02086,
+                0.02081
               ],
-              "range_compression": 0.8822,
+              "range_compression": 1.2514,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.4342,
-              "volume_price_response_pct_per_1000_quote": 1.420974,
-              "volatility_expansion_ratio": 0.6471,
+              "return_15m_pct": -0.0478,
+              "volume_price_response_pct_per_1000_quote": -0.01548,
+              "volatility_expansion_ratio": 1.1504,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "binance_alpha",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.0,
-              "rvol_1h": 0.1721,
+              "rvol_15m": null,
+              "rvol_1h": 0.379,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.02085116,
-                0.02085116,
-                0.02085116
+                0.02118,
+                0.02118,
+                0.02088716
               ],
               "range_compression": null,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.0,
-              "volume_price_response_pct_per_1000_quote": null,
-              "volatility_expansion_ratio": 0.0,
+              "return_15m_pct": -1.3826,
+              "volume_price_response_pct_per_1000_quote": -76.614559,
+              "volatility_expansion_ratio": 11.5051,
               "volume_is_not_taker_buy_pressure": true
             }
           }
@@ -1155,17 +1151,19 @@
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
           "book_snapshot_interval_minutes": null,
-          "observed_trades": 7,
-          "observed_buy_fraction": "0.3052"
+          "observed_trades": 6,
+          "observed_buy_fraction": "0.1976"
         },
         {
           "coin": "TRUST",
           "venue": "bitget",
-          "trades_recent": "UNKNOWN",
+          "trades_recent": "SELL_DOMINANT_SAMPLE",
           "ask_depth_change": "UNKNOWN",
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
-          "book_snapshot_interval_minutes": null
+          "book_snapshot_interval_minutes": null,
+          "observed_trades": 5,
+          "observed_buy_fraction": "0.2574"
         }
       ],
       "price_volume_confirmation": {
@@ -1173,97 +1171,97 @@
         "markets": [
           {
             "venue": "gate",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 1.652,
-              "rvol_1h": 0.7936,
+              "rvol_15m": 2.1032,
+              "rvol_1h": 0.9466,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.05253,
-                0.05247,
-                0.05254
+                0.05417,
+                0.05391,
+                0.05412
               ],
-              "range_compression": 1.3935,
+              "range_compression": 2.0352,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.095,
-              "volume_price_response_pct_per_1000_quote": 0.034952,
-              "volatility_expansion_ratio": 1.0857,
+              "return_15m_pct": -0.1476,
+              "volume_price_response_pct_per_1000_quote": -0.048017,
+              "volatility_expansion_ratio": 2.4765,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "kucoin",
-            "latest_minute_ms": 1796111640000,
+            "latest_minute_ms": 1796171640000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.8084,
-              "rvol_1h": 2.7668,
+              "rvol_15m": 2.954,
+              "rvol_1h": 11.8464,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.05513,
-                0.05513,
-                0.05513
+                0.05683,
+                0.0564,
+                0.05656
               ],
-              "range_compression": 0.0704,
+              "range_compression": 4.0052,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.0181,
-              "volume_price_response_pct_per_1000_quote": 0.230446,
-              "volatility_expansion_ratio": 0.0346,
+              "return_15m_pct": 0.176,
+              "volume_price_response_pct_per_1000_quote": 0.334123,
+              "volatility_expansion_ratio": 2.216,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "mexc",
-            "latest_minute_ms": 1796055300000,
+            "latest_minute_ms": 1796109300000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 1.483,
-              "rvol_1h": 1.0694,
-              "higher_lows": true,
+              "rvol_15m": 1.4537,
+              "rvol_1h": 0.8071,
+              "higher_lows": false,
               "last_three_10m_lows": [
-                0.05032,
-                0.05033,
-                0.0506
+                0.0544,
+                0.05452,
+                0.05452
               ],
-              "range_compression": 1.6378,
+              "range_compression": 0.821,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.833,
-              "volume_price_response_pct_per_1000_quote": 1.0194,
-              "volatility_expansion_ratio": 1.3429,
+              "return_15m_pct": 0.33,
+              "volume_price_response_pct_per_1000_quote": 0.494959,
+              "volatility_expansion_ratio": 1.0078,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "bitget",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.5803,
-              "rvol_1h": 0.9367,
-              "higher_lows": true,
+              "rvol_15m": 0.9592,
+              "rvol_1h": 0.2759,
+              "higher_lows": false,
               "last_three_10m_lows": [
-                0.0524,
-                0.05241,
-                0.05243
+                0.05407,
+                0.05386,
+                0.05404
               ],
-              "range_compression": 1.2328,
+              "range_compression": 2.0932,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.1904,
-              "volume_price_response_pct_per_1000_quote": 0.228114,
-              "volatility_expansion_ratio": 0.922,
+              "return_15m_pct": -0.1846,
+              "volume_price_response_pct_per_1000_quote": -0.11606,
+              "volatility_expansion_ratio": 2.9028,
               "volume_is_not_taker_buy_pressure": true
             }
           },
@@ -1296,9 +1294,7 @@
         "status": "NOT_CORROBORATED_UNKNOWN"
       },
       "ignition_path": {
-        "sample_buy_dominant_venues": [
-          "bitget"
-        ],
+        "sample_buy_dominant_venues": [],
         "snapshot_ask_thinner_venues": [],
         "both_in_same_venue": [],
         "independent_research_trigger": false,
@@ -1317,24 +1313,22 @@
         {
           "coin": "B2",
           "venue": "mexc",
-          "trades_recent": "SELL_DOMINANT_SAMPLE",
+          "trades_recent": "MIXED_SAMPLE",
           "ask_depth_change": "UNKNOWN",
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
           "book_snapshot_interval_minutes": null,
           "observed_trades": 6,
-          "observed_buy_fraction": "0.1480"
+          "observed_buy_fraction": "0.5661"
         },
         {
           "coin": "B2",
           "venue": "bitget",
-          "trades_recent": "BUY_DOMINANT_SAMPLE",
+          "trades_recent": "UNKNOWN",
           "ask_depth_change": "UNKNOWN",
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
-          "book_snapshot_interval_minutes": null,
-          "observed_trades": 9,
-          "observed_buy_fraction": "0.9472"
+          "book_snapshot_interval_minutes": null
         }
       ],
       "price_volume_confirmation": {
@@ -1342,97 +1336,97 @@
         "markets": [
           {
             "venue": "gate",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.9617,
-              "rvol_1h": 2.3006,
-              "higher_lows": true,
+              "rvol_15m": 31.9919,
+              "rvol_1h": 3.1054,
+              "higher_lows": false,
               "last_three_10m_lows": [
-                0.3965,
-                0.3984,
-                0.3988
+                0.3988,
+                0.3975,
+                0.3978
               ],
-              "range_compression": 1.1267,
+              "range_compression": 1.7634,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.3504,
-              "volume_price_response_pct_per_1000_quote": 0.427271,
-              "volatility_expansion_ratio": 1.1559,
+              "return_15m_pct": 0.0251,
+              "volume_price_response_pct_per_1000_quote": 0.004524,
+              "volatility_expansion_ratio": 1.5867,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "kucoin",
-            "latest_minute_ms": 1796111640000,
+            "latest_minute_ms": 1796171640000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
               "rvol_15m": null,
-              "rvol_1h": 0.0,
+              "rvol_1h": null,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.4001,
-                0.4001,
-                0.4001
+                0.4008,
+                0.4008,
+                0.4021
               ],
               "range_compression": null,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.0,
-              "volume_price_response_pct_per_1000_quote": null,
-              "volatility_expansion_ratio": 0.0,
+              "return_15m_pct": 0.499,
+              "volume_price_response_pct_per_1000_quote": 1.957916,
+              "volatility_expansion_ratio": null,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "mexc",
-            "latest_minute_ms": 1796055300000,
+            "latest_minute_ms": 1796109300000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 1.1194,
-              "rvol_1h": 1.2015,
-              "higher_lows": false,
+              "rvol_15m": 1.1518,
+              "rvol_1h": 0.947,
+              "higher_lows": true,
               "last_three_10m_lows": [
-                0.39533,
-                0.3943,
-                0.39577
+                0.397,
+                0.39877,
+                0.39901
               ],
-              "range_compression": 1.1846,
+              "range_compression": 0.4599,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.0303,
-              "volume_price_response_pct_per_1000_quote": 0.044652,
-              "volatility_expansion_ratio": 0.2349,
+              "return_15m_pct": 0.1454,
+              "volume_price_response_pct_per_1000_quote": 0.213079,
+              "volatility_expansion_ratio": 0.4375,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "bitget",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 1.0889,
-              "rvol_1h": 0.8829,
-              "higher_lows": true,
+              "rvol_15m": 8.7916,
+              "rvol_1h": 1.6028,
+              "higher_lows": false,
               "last_three_10m_lows": [
-                0.39642,
-                0.39774,
-                0.3983
+                0.39883,
+                0.39836,
+                0.39809
               ],
-              "range_compression": 1.2637,
+              "range_compression": 1.5068,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.4259,
-              "volume_price_response_pct_per_1000_quote": 0.173823,
-              "volatility_expansion_ratio": 1.0697,
+              "return_15m_pct": -0.0201,
+              "volume_price_response_pct_per_1000_quote": -0.001742,
+              "volatility_expansion_ratio": 1.1242,
               "volume_is_not_taker_buy_pressure": true
             }
           }
@@ -1461,7 +1455,9 @@
         "status": "NOT_CORROBORATED_UNKNOWN"
       },
       "ignition_path": {
-        "sample_buy_dominant_venues": [],
+        "sample_buy_dominant_venues": [
+          "mexc"
+        ],
         "snapshot_ask_thinner_venues": [],
         "both_in_same_venue": [],
         "independent_research_trigger": false,
@@ -1471,22 +1467,24 @@
         {
           "coin": "CYS",
           "venue": "gate",
-          "trades_recent": "UNKNOWN",
+          "trades_recent": "SELL_DOMINANT_SAMPLE",
           "ask_depth_change": "UNKNOWN",
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
-          "book_snapshot_interval_minutes": null
+          "book_snapshot_interval_minutes": null,
+          "observed_trades": 3,
+          "observed_buy_fraction": "0.0000"
         },
         {
           "coin": "CYS",
           "venue": "mexc",
-          "trades_recent": "MIXED_SAMPLE",
+          "trades_recent": "BUY_DOMINANT_SAMPLE",
           "ask_depth_change": "UNKNOWN",
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
           "book_snapshot_interval_minutes": null,
           "observed_trades": 6,
-          "observed_buy_fraction": "0.5828"
+          "observed_buy_fraction": "0.6850"
         },
         {
           "coin": "CYS",
@@ -1503,121 +1501,121 @@
         "markets": [
           {
             "venue": "gate",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
+            "features": {
+              "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
+              "expected_minutes": 120,
+              "received_minutes": 120,
+              "missing_minutes": 0,
+              "rvol_15m": 0.4239,
+              "rvol_1h": 9.7844,
+              "higher_lows": true,
+              "last_three_10m_lows": [
+                0.04644,
+                0.04666,
+                0.04667
+              ],
+              "range_compression": 0.4993,
+              "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
+              "return_15m_pct": 0.0643,
+              "volume_price_response_pct_per_1000_quote": 0.180109,
+              "volatility_expansion_ratio": 0.3471,
+              "volume_is_not_taker_buy_pressure": true
+            }
+          },
+          {
+            "venue": "kucoin",
+            "latest_minute_ms": 1796171640000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
               "rvol_15m": 0.0,
-              "rvol_1h": 1.7864,
+              "rvol_1h": 0.9383,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.0455,
-                0.04533,
-                0.04537
+                0.04677,
+                0.04677,
+                0.04677
               ],
-              "range_compression": 1.0966,
+              "range_compression": 0.0,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.6609,
+              "return_15m_pct": 0.0,
               "volume_price_response_pct_per_1000_quote": null,
-              "volatility_expansion_ratio": 0.7772,
-              "volume_is_not_taker_buy_pressure": true
-            }
-          },
-          {
-            "venue": "kucoin",
-            "latest_minute_ms": 1796111640000,
-            "features": {
-              "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
-              "expected_minutes": 120,
-              "received_minutes": 120,
-              "missing_minutes": 0,
-              "rvol_15m": 0.503,
-              "rvol_1h": 1.8614,
-              "higher_lows": false,
-              "last_three_10m_lows": [
-                0.04662,
-                0.04698,
-                0.04698
-              ],
-              "range_compression": 0.5007,
-              "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": -0.2336,
-              "volume_price_response_pct_per_1000_quote": -0.679298,
-              "volatility_expansion_ratio": 0.9367,
+              "volatility_expansion_ratio": 0.0,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "mexc",
-            "latest_minute_ms": 1796055300000,
+            "latest_minute_ms": 1796109300000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 1.2088,
-              "rvol_1h": 1.144,
-              "higher_lows": true,
+              "rvol_15m": 0.8679,
+              "rvol_1h": 0.8334,
+              "higher_lows": false,
               "last_three_10m_lows": [
-                0.0453,
-                0.0454,
-                0.0455
+                0.0468,
+                0.0468,
+                0.0467
               ],
-              "range_compression": 1.9956,
+              "range_compression": 0.9915,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 1.0989,
-              "volume_price_response_pct_per_1000_quote": 1.764138,
-              "volatility_expansion_ratio": 1.276,
+              "return_15m_pct": -0.2128,
+              "volume_price_response_pct_per_1000_quote": -0.427117,
+              "volatility_expansion_ratio": 1.2111,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "bitget",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.8538,
-              "rvol_1h": 1.6027,
+              "rvol_15m": 0.9556,
+              "rvol_1h": 2.3329,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.04557,
-                0.04543,
-                0.04543
+                0.04645,
+                0.04665,
+                0.04659
               ],
-              "range_compression": 0.7598,
+              "range_compression": 0.9959,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.4402,
-              "volume_price_response_pct_per_1000_quote": 0.477665,
-              "volatility_expansion_ratio": 0.434,
+              "return_15m_pct": 0.0214,
+              "volume_price_response_pct_per_1000_quote": 0.0203,
+              "volatility_expansion_ratio": 0.791,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "binance_alpha",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.2676,
-              "rvol_1h": 16.666,
-              "higher_lows": false,
+              "rvol_15m": 0.3547,
+              "rvol_1h": 1.1189,
+              "higher_lows": true,
               "last_three_10m_lows": [
-                0.04574588,
-                0.04540393,
-                0.04547398
+                0.04645836,
+                0.04661021,
+                0.04665056
               ],
-              "range_compression": 1.0389,
+              "range_compression": 0.7333,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.5846,
-              "volume_price_response_pct_per_1000_quote": 1.245183,
-              "volatility_expansion_ratio": 0.563,
+              "return_15m_pct": -0.1972,
+              "volume_price_response_pct_per_1000_quote": -1.558777,
+              "volatility_expansion_ratio": 0.5798,
               "volume_is_not_taker_buy_pressure": true
             }
           }
@@ -1656,13 +1654,13 @@
         {
           "coin": "STBL",
           "venue": "gate",
-          "trades_recent": "MIXED_SAMPLE",
+          "trades_recent": "SELL_DOMINANT_SAMPLE",
           "ask_depth_change": "UNKNOWN",
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
           "book_snapshot_interval_minutes": null,
-          "observed_trades": 39,
-          "observed_buy_fraction": "0.6040"
+          "observed_trades": 4,
+          "observed_buy_fraction": "0.0000"
         },
         {
           "coin": "STBL",
@@ -1673,7 +1671,7 @@
           "trade_tape_incomplete": true,
           "book_snapshot_interval_minutes": null,
           "observed_trades": 6,
-          "observed_buy_fraction": "0.1466"
+          "observed_buy_fraction": "0.3343"
         }
       ],
       "price_volume_confirmation": {
@@ -1681,97 +1679,97 @@
         "markets": [
           {
             "venue": "gate",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.6623,
-              "rvol_1h": 1.2409,
-              "higher_lows": true,
+              "rvol_15m": 2.4297,
+              "rvol_1h": 0.8529,
+              "higher_lows": false,
               "last_three_10m_lows": [
-                0.01933,
-                0.01935,
-                0.01936
+                0.01952,
+                0.01948,
+                0.01934
               ],
-              "range_compression": 0.7737,
+              "range_compression": 1.6258,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.3616,
-              "volume_price_response_pct_per_1000_quote": 0.315585,
-              "volatility_expansion_ratio": 0.7302,
+              "return_15m_pct": -0.5131,
+              "volume_price_response_pct_per_1000_quote": -0.275621,
+              "volatility_expansion_ratio": 1.1635,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "kucoin",
-            "latest_minute_ms": 1796111640000,
+            "latest_minute_ms": 1796171640000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.8009,
-              "rvol_1h": 1.0564,
-              "higher_lows": true,
+              "rvol_15m": 1.211,
+              "rvol_1h": 0.7167,
+              "higher_lows": false,
               "last_three_10m_lows": [
-                0.01947,
-                0.01963,
-                0.01968
+                0.01958,
+                0.01957,
+                0.01955
               ],
-              "range_compression": 1.4143,
+              "range_compression": 0.771,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.2543,
-              "volume_price_response_pct_per_1000_quote": 1.580745,
-              "volatility_expansion_ratio": 0.4964,
+              "return_15m_pct": -0.2551,
+              "volume_price_response_pct_per_1000_quote": -1.186089,
+              "volatility_expansion_ratio": 0.6861,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "mexc",
-            "latest_minute_ms": 1796055300000,
+            "latest_minute_ms": 1796109300000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.7165,
-              "rvol_1h": 1.5024,
+              "rvol_15m": 1.1292,
+              "rvol_1h": 0.8478,
               "higher_lows": false,
               "last_three_10m_lows": [
                 0.01944,
-                0.01942,
-                0.01942
+                0.01943,
+                0.01945
               ],
-              "range_compression": 1.4802,
+              "range_compression": 0.8578,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.7209,
-              "volume_price_response_pct_per_1000_quote": 1.382882,
-              "volatility_expansion_ratio": 1.1945,
+              "return_15m_pct": 0.0,
+              "volume_price_response_pct_per_1000_quote": 0.0,
+              "volatility_expansion_ratio": 0.5172,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "binance_alpha",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 37.8053,
-              "rvol_1h": 2.0437,
+              "rvol_15m": 0.7718,
+              "rvol_1h": 0.0444,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.01924959,
-                0.01924959,
-                0.01934669
+                0.01955568,
+                0.0194438,
+                0.01935662
               ],
-              "range_compression": null,
+              "range_compression": 3.4451,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.5044,
-              "volume_price_response_pct_per_1000_quote": 5.027401,
-              "volatility_expansion_ratio": 5.2364,
+              "return_15m_pct": -1.0179,
+              "volume_price_response_pct_per_1000_quote": -46.963314,
+              "volatility_expansion_ratio": 2.4359,
               "volume_is_not_taker_buy_pressure": true
             }
           }
@@ -1800,9 +1798,7 @@
         "status": "NOT_CORROBORATED_UNKNOWN"
       },
       "ignition_path": {
-        "sample_buy_dominant_venues": [
-          "bitget"
-        ],
+        "sample_buy_dominant_venues": [],
         "snapshot_ask_thinner_venues": [],
         "both_in_same_venue": [],
         "independent_research_trigger": false,
@@ -1817,19 +1813,19 @@
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
           "book_snapshot_interval_minutes": null,
-          "observed_trades": 18,
-          "observed_buy_fraction": "0.5913"
+          "observed_trades": 34,
+          "observed_buy_fraction": "0.5883"
         },
         {
           "coin": "BSB",
           "venue": "bitget",
-          "trades_recent": "BUY_DOMINANT_SAMPLE",
+          "trades_recent": "MIXED_SAMPLE",
           "ask_depth_change": "UNKNOWN",
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
           "book_snapshot_interval_minutes": null,
-          "observed_trades": 9,
-          "observed_buy_fraction": "0.6683"
+          "observed_trades": 5,
+          "observed_buy_fraction": "0.4849"
         }
       ],
       "price_volume_confirmation": {
@@ -1837,49 +1833,49 @@
         "markets": [
           {
             "venue": "mexc",
-            "latest_minute_ms": 1796055300000,
+            "latest_minute_ms": 1796109300000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 1.8661,
-              "rvol_1h": 1.237,
-              "higher_lows": true,
+              "rvol_15m": 0.5996,
+              "rvol_1h": 0.8614,
+              "higher_lows": false,
               "last_three_10m_lows": [
-                0.06932,
-                0.06933,
-                0.06982
+                0.07083,
+                0.07058,
+                0.07081
               ],
-              "range_compression": 1.8632,
+              "range_compression": 1.2216,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 1.0208,
-              "volume_price_response_pct_per_1000_quote": 0.134043,
-              "volatility_expansion_ratio": 1.4156,
+              "return_15m_pct": 0.4531,
+              "volume_price_response_pct_per_1000_quote": 0.512925,
+              "volatility_expansion_ratio": 0.7721,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "bitget",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.2718,
-              "rvol_1h": 1.0598,
-              "higher_lows": true,
+              "rvol_15m": 0.9118,
+              "rvol_1h": 3.0747,
+              "higher_lows": false,
               "last_three_10m_lows": [
-                0.07019,
-                0.07025,
-                0.0703
+                0.07223,
+                0.07216,
+                0.07214
               ],
-              "range_compression": 0.6917,
+              "range_compression": 0.7056,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.0,
-              "volume_price_response_pct_per_1000_quote": 0.0,
-              "volatility_expansion_ratio": 0.8633,
+              "return_15m_pct": -0.1522,
+              "volume_price_response_pct_per_1000_quote": -0.07778,
+              "volatility_expansion_ratio": 0.6731,
               "volume_is_not_taker_buy_pressure": true
             }
           },
@@ -1889,34 +1885,34 @@
           },
           {
             "venue": "binance_alpha",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.1994,
-              "rvol_1h": 2.3696,
+              "rvol_15m": 0.2768,
+              "rvol_1h": 0.998,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.07026383,
-                0.0702922,
-                0.0702922
+                0.07223739,
+                0.07221838,
+                0.07217864
               ],
-              "range_compression": 0.3057,
+              "range_compression": 0.6165,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": -0.0522,
-              "volume_price_response_pct_per_1000_quote": -0.564405,
-              "volatility_expansion_ratio": 0.1182,
+              "return_15m_pct": -0.055,
+              "volume_price_response_pct_per_1000_quote": -0.487228,
+              "volatility_expansion_ratio": 0.3574,
               "volume_is_not_taker_buy_pressure": true
             }
           }
         ],
         "cross_venue_close_dispersion": {
           "status": "MATCHED_MINUTE_RESEARCH_ONLY",
-          "minute_ms": 1796079480000,
+          "minute_ms": 1796133480000,
           "matched_venues": 2,
-          "max_min_close_difference_pct": 0.1107,
+          "max_min_close_difference_pct": 0.0536,
           "warning": "SYMBOL_IDENTITY_UNVERIFIED; CANDLE_DIFFERENCE_NOT_EXECUTABLE_BID_ASK"
         },
         "strong_alert": false,
@@ -1967,7 +1963,7 @@
           "trade_tape_incomplete": true,
           "book_snapshot_interval_minutes": null,
           "observed_trades": 6,
-          "observed_buy_fraction": "0.8530"
+          "observed_buy_fraction": "0.8362"
         },
         {
           "coin": "AIO",
@@ -1977,8 +1973,8 @@
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
           "book_snapshot_interval_minutes": null,
-          "observed_trades": 11,
-          "observed_buy_fraction": "0.2113"
+          "observed_trades": 16,
+          "observed_buy_fraction": "0.3034"
         }
       ],
       "price_volume_confirmation": {
@@ -1986,97 +1982,97 @@
         "markets": [
           {
             "venue": "gate",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.4803,
-              "rvol_1h": 5.2641,
+              "rvol_15m": 0.4236,
+              "rvol_1h": 0.2703,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.02937,
-                0.0294,
-                0.02936
+                0.02928,
+                0.02918,
+                0.02912
               ],
-              "range_compression": 0.625,
+              "range_compression": 1.2801,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.068,
-              "volume_price_response_pct_per_1000_quote": 0.393479,
-              "volatility_expansion_ratio": 0.5409,
+              "return_15m_pct": -0.5123,
+              "volume_price_response_pct_per_1000_quote": -8.212617,
+              "volatility_expansion_ratio": 1.2791,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "kucoin",
-            "latest_minute_ms": 1796111640000,
+            "latest_minute_ms": 1796171640000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.0316,
-              "rvol_1h": 1.3414,
+              "rvol_15m": null,
+              "rvol_1h": 0.1713,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.02911,
-                0.02917,
-                0.02917
+                0.029,
+                0.029,
+                0.02875
               ],
-              "range_compression": 0.2839,
+              "range_compression": null,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.1371,
-              "volume_price_response_pct_per_1000_quote": 54.397784,
-              "volatility_expansion_ratio": 0.2414,
+              "return_15m_pct": -0.8621,
+              "volume_price_response_pct_per_1000_quote": -11.732601,
+              "volatility_expansion_ratio": null,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "mexc",
-            "latest_minute_ms": 1796055300000,
+            "latest_minute_ms": 1796109300000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 1.2303,
-              "rvol_1h": 1.0105,
-              "higher_lows": false,
+              "rvol_15m": 1.0462,
+              "rvol_1h": 1.5386,
+              "higher_lows": true,
               "last_three_10m_lows": [
-                0.02949,
-                0.02946,
-                0.02977
+                0.02878,
+                0.02885,
+                0.02889
               ],
-              "range_compression": 2.1613,
+              "range_compression": 0.9369,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 2.1578,
-              "volume_price_response_pct_per_1000_quote": 2.720644,
-              "volatility_expansion_ratio": 1.6645,
+              "return_15m_pct": 0.1038,
+              "volume_price_response_pct_per_1000_quote": 0.150321,
+              "volatility_expansion_ratio": 0.9063,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "bitget",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.8438,
-              "rvol_1h": 1.1906,
+              "rvol_15m": 0.9034,
+              "rvol_1h": 1.1302,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.02927,
-                0.029237,
-                0.029203
+                0.029194,
+                0.029077,
+                0.028961
               ],
-              "range_compression": 0.7863,
+              "range_compression": 1.2218,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": -0.0751,
-              "volume_price_response_pct_per_1000_quote": -0.074432,
-              "volatility_expansion_ratio": 0.7046,
+              "return_15m_pct": -0.5149,
+              "volume_price_response_pct_per_1000_quote": -0.681961,
+              "volatility_expansion_ratio": 1.4495,
               "volume_is_not_taker_buy_pressure": true
             }
           }
@@ -2127,73 +2123,73 @@
         "markets": [
           {
             "venue": "kucoin",
-            "latest_minute_ms": 1796111640000,
+            "latest_minute_ms": 1796171640000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": null,
-              "rvol_1h": 0.0,
+              "rvol_15m": 1.08,
+              "rvol_1h": 0.9819,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.0316,
-                0.0316,
-                0.0316
+                0.0313,
+                0.0312,
+                0.0312
               ],
-              "range_compression": null,
+              "range_compression": 1.008,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.0,
-              "volume_price_response_pct_per_1000_quote": null,
-              "volatility_expansion_ratio": null,
+              "return_15m_pct": 0.3205,
+              "volume_price_response_pct_per_1000_quote": 0.541226,
+              "volatility_expansion_ratio": 1.3638,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "mexc",
-            "latest_minute_ms": 1796055300000,
+            "latest_minute_ms": 1796109300000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.0504,
-              "rvol_1h": 0.4716,
+              "rvol_15m": 10.3168,
+              "rvol_1h": 0.7432,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.029,
-                0.029,
-                0.0292
+                0.0306,
+                0.0306,
+                0.03
               ],
-              "range_compression": 1.4173,
+              "range_compression": 4.9918,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 1.7182,
-              "volume_price_response_pct_per_1000_quote": 52.619568,
-              "volatility_expansion_ratio": 1.0922,
+              "return_15m_pct": 0.0,
+              "volume_price_response_pct_per_1000_quote": 0.0,
+              "volatility_expansion_ratio": 4.6172,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "binance_alpha",
-            "latest_minute_ms": 1796079480000,
+            "latest_minute_ms": 1796133480000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.0,
-              "rvol_1h": 0.0654,
+              "rvol_15m": 0.3305,
+              "rvol_1h": 0.7923,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.02928989,
-                0.02929445,
-                0.02929445
+                0.03049236,
+                0.03053,
+                0.03046257
               ],
-              "range_compression": 0.0,
+              "range_compression": 0.4108,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.0,
-              "volume_price_response_pct_per_1000_quote": null,
-              "volatility_expansion_ratio": 0.0,
+              "return_15m_pct": -0.1618,
+              "volume_price_response_pct_per_1000_quote": -1.090935,
+              "volatility_expansion_ratio": 0.4966,
               "volume_is_not_taker_buy_pressure": true
             }
           }
@@ -2237,8 +2233,8 @@
           "liquidity_not_proven_withdrawn": true,
           "trade_tape_incomplete": true,
           "book_snapshot_interval_minutes": null,
-          "observed_trades": 11,
-          "observed_buy_fraction": "0.0235"
+          "observed_trades": 6,
+          "observed_buy_fraction": "0.1922"
         }
       ],
       "price_volume_confirmation": {
@@ -2246,49 +2242,49 @@
         "markets": [
           {
             "venue": "kucoin",
-            "latest_minute_ms": 1796111640000,
+            "latest_minute_ms": 1796171640000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 0.0,
-              "rvol_1h": 68.9105,
-              "higher_lows": true,
+              "rvol_15m": 0.0151,
+              "rvol_1h": 0.1014,
+              "higher_lows": false,
               "last_three_10m_lows": [
-                0.019643,
-                0.019891,
-                0.019972
+                0.021465,
+                0.021443,
+                0.021443
               ],
-              "range_compression": null,
+              "range_compression": 0.0,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": 0.0,
-              "volume_price_response_pct_per_1000_quote": null,
-              "volatility_expansion_ratio": 0.0,
+              "return_15m_pct": -0.1025,
+              "volume_price_response_pct_per_1000_quote": -22.118286,
+              "volatility_expansion_ratio": 0.108,
               "volume_is_not_taker_buy_pressure": true
             }
           },
           {
             "venue": "mexc",
-            "latest_minute_ms": 1796055300000,
+            "latest_minute_ms": 1796109300000,
             "features": {
               "status": "COMPLETE_120_CONSECUTIVE_1M_BARS",
               "expected_minutes": 120,
               "received_minutes": 120,
               "missing_minutes": 0,
-              "rvol_15m": 2.6809,
-              "rvol_1h": 0.9675,
+              "rvol_15m": 1.6991,
+              "rvol_1h": 0.8087,
               "higher_lows": false,
               "last_three_10m_lows": [
-                0.02065,
-                0.02061,
-                0.02056
+                0.01959,
+                0.01953,
+                0.01953
               ],
-              "range_compression": 1.7223,
+              "range_compression": 1.7968,
               "range_compression_interpretation": "RATIO_ONLY_NOT_PROOF_OF_MANIPULATION",
-              "return_15m_pct": -0.2903,
-              "volume_price_response_pct_per_1000_quote": -0.092248,
-              "volatility_expansion_ratio": 1.2976,
+              "return_15m_pct": -0.1015,
+              "volume_price_response_pct_per_1000_quote": -0.087024,
+              "volatility_expansion_ratio": 2.021,
               "volume_is_not_taker_buy_pressure": true
             }
           },
