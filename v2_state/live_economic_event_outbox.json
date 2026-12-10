@@ -1,6 +1,6 @@
 {
   "schema": "radar-v2-live-evidence-events-1",
-  "asof_ms": 1796814507872,
+  "asof_ms": 1796866286567,
   "events": [
     {
       "coin": "STAR",
@@ -9670,6 +9670,115 @@
       "packet_path": "v2_state/evidence_packets/b6d3bad302e0d345515010.json",
       "evidence_only_not_future_10x_prediction": true,
       "only_review_candidate": true
+    },
+    {
+      "coin": "B2",
+      "first_seen_ms": 1796866256529,
+      "evidence_state": "INDEPENDENT_SPOT_IGNITION_OBSERVED",
+      "spot_markets": [
+        {
+          "venue": "bitget",
+          "pair": "B2USDT",
+          "phase": "early_90s",
+          "buy_quote": "1841.0530632",
+          "sell_quote": "606.9108769",
+          "window_start_ms": 1796866166529,
+          "window_end_ms": 1796866256529,
+          "ask_depleted_fraction": "0.4507645220960054377568839805",
+          "book_from_ms": 1796866166309,
+          "book_to_ms": 1796866253009,
+          "book_from_seq": 236130644786,
+          "book_to_seq": 236131390822,
+          "book_observed": {
+            "status": "VERIFIED_SEQUENCED_BOOK_INTERVAL",
+            "from_ms": 1796866166309,
+            "to_ms": 1796866253009,
+            "from_seq": 236130644786,
+            "to_seq": 236131390822,
+            "reference_price": "0.39923",
+            "ask_before_quote": "9710.9050527",
+            "ask_after_quote": "5333.5735775",
+            "ask_before_token_qty": "24127.35",
+            "ask_after_token_qty": "13210.01",
+            "depth_reference": "FIXED_PRE_EVENT_MID_2PCT_VERIFIED_BOOK_COVERAGE",
+            "fraction_depleted": "0.4507645220960054377568839805",
+            "visible_slippage_cost_at_before": "39.94400"
+          },
+          "tape_observed": {
+            "status": "LIVE_TRANSPORT_CONTINUOUS_NOT_EXCHANGE_AUDITED",
+            "buy_quote": "1841.0530632",
+            "sell_quote": "606.9108769",
+            "quote_total": "2447.9639401",
+            "buy_fraction": "0.7520752381363887558680137765",
+            "trades": 23,
+            "window_start_ms": 1796866166529,
+            "window_end_ms": 1796866256529,
+            "strict_sequence_supported": false
+          },
+          "identity_verified": true,
+          "blockers": []
+        }
+      ],
+      "preparation_proved": false,
+      "dex_active_quote": {
+        "status": "V3_ACTIVE_TICK_2PCT_RAW_QUOTE_ESTIMATED",
+        "pool": "0xc1a780989734a0e5df875cebe410748562e1c5e6",
+        "factory": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+        "token0": "0x783c3f003f172c6ac5ac700218a357d2d66ee2a2",
+        "token1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+        "target": "0x783c3f003f172c6ac5ac700218a357d2d66ee2a2",
+        "quote_token": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+        "quote_token_decimals": 18,
+        "quote_needed_for_2pct_price_impact": "13.42177896286649956236312984",
+        "token_qty_out_before_2pct_price_impact": "21753.15580736259082385739985",
+        "token_qty_source": "PINNED_V3_FULL_INITIALIZED_TICKS_WITHIN_2PCT",
+        "onchain_liquidity_raw": "54572215361241617762190",
+        "sqrt_price_x96": "1958273949934571159774298112",
+        "active_tick": -74010,
+        "initialized_ticks_in_band": 0,
+        "scope": "Current pool curve only; does not include other pools/CEX asks, no USD conversion, swap fees excluded; quote capacity variation alone does not prove LP withdrawal",
+        "collected_ms": 1795177719301,
+        "pinned_finalized_block": 134695150
+      },
+      "onchain_economics": {},
+      "unified_economic_evidence": {
+        "phase": "DATA_INSUFFICIENT_UNKNOWN",
+        "preparation_present": false,
+        "historical_wallet_report_status": "STALE_OR_FUTURE_MULTI_DAY_REPORT",
+        "observed_multiday_wallet_count_unknown_owners": 0,
+        "multiday_wallet_evidence": [],
+        "wallet_3d_7d_30d_net_retained_delta_token": "0",
+        "full_period_transfer_reconciled_wallets": 0,
+        "existing_verified_cex_inventory_preparation": false,
+        "onchain_short_window_cluster_unknown_owner": false,
+        "spot_ignition_observed": false,
+        "spot_windows": [],
+        "preparation_before_spot_proved_in_observation_time": false,
+        "dex_scope": {
+          "status": "NO_FRESH_SUPPORTED_V3_POOL"
+        },
+        "visible_ask_token_qty_across_observed_independent_venues_and_one_pool": null,
+        "relative_retained_balance_change_to_partial_observed_ask_depth": null,
+        "sellable_supply_denominator_complete": false,
+        "orders_cancelled_vs_consumed_exactly_known": false,
+        "price_pump_predicted_or_buy_recommended": false,
+        "evidence_uncertainty": [
+          "NO_FULL_CEX_OR_DEX_GLOBAL_SELLABLE_SUPPLY",
+          "UNKNOWN_BENEFICIAL_OWNER_AND_POSSIBLE_INTERNAL_HOPS",
+          "L2_ASK_REMOVAL_MAY_BE_CANCELS_OR_TAKER_CONSUMPTION",
+          "HISTORICAL_TX_IDS_NOT_AVAILABLE_WHEN_ARCHIVE_COVERAGE_MISSING",
+          "NO_BACKTESTED_FALSE_ALARM_RATE"
+        ]
+      },
+      "buy_signal": false,
+      "validated_future_10x": false,
+      "evidence_packet_id": "07f39d95a3d6e5b0ed2b17",
+      "evidence_packet_sha256": "57770c4e1b28fc2aabb455ac28ec59a4def7687ce90397a4e385d0af164860ba",
+      "evidence_packet_schema": "radar-v2-alarm-evidence-packet-1",
+      "evidence_packet_scope": "BOUND_REAL_OBSERVATIONS_MAY_BE_PARTIAL",
+      "packet_path": "v2_state/evidence_packets/07f39d95a3d6e5b0ed2b17.json",
+      "evidence_only_not_future_10x_prediction": true,
+      "only_review_candidate": false
     }
   ],
   "last_state": {
@@ -9681,7 +9790,7 @@
     "APR": "EVIDENCE_INSUFFICIENT_UNKNOWN",
     "IN": "EVIDENCE_INSUFFICIENT_UNKNOWN",
     "TRUST": "EVIDENCE_INSUFFICIENT_UNKNOWN",
-    "B2": "EVIDENCE_INSUFFICIENT_UNKNOWN",
+    "B2": "INDEPENDENT_SPOT_IGNITION_OBSERVED",
     "CYS": "EVIDENCE_INSUFFICIENT_UNKNOWN",
     "STBL": "EVIDENCE_INSUFFICIENT_UNKNOWN",
     "BSB": "EVIDENCE_INSUFFICIENT_UNKNOWN",
