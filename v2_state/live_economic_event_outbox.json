@@ -1,6 +1,6 @@
 {
   "schema": "radar-v2-live-evidence-events-1",
-  "asof_ms": 1796975662993,
+  "asof_ms": 1797034590975,
   "events": [
     {
       "coin": "STAR",
@@ -10089,6 +10089,117 @@
       "packet_path": "v2_state/evidence_packets/df82b782551eb9adbb507e.json",
       "evidence_only_not_future_10x_prediction": true,
       "only_review_candidate": false
+    },
+    {
+      "coin": "IN",
+      "first_seen_ms": 1797034580963,
+      "evidence_state": "SPOT_MARKET_IDENTITY_REVIEW_URGENT",
+      "spot_markets": [
+        {
+          "venue": "bitget",
+          "pair": "INUSDT",
+          "phase": "early_90s",
+          "buy_quote": "11599.096498",
+          "sell_quote": "3322.774459",
+          "window_start_ms": 1797034490963,
+          "window_end_ms": 1797034580963,
+          "ask_depleted_fraction": "0.5876003258232253293114039567",
+          "book_from_ms": 1797034488084,
+          "book_to_ms": 1797034580639,
+          "book_from_seq": 237513703461,
+          "book_to_seq": 237514343607,
+          "book_observed": {
+            "status": "VERIFIED_SEQUENCED_BOOK_INTERVAL",
+            "from_ms": 1797034488084,
+            "to_ms": 1797034580639,
+            "from_seq": 237513703461,
+            "to_seq": 237514343607,
+            "reference_price": "0.01756",
+            "ask_before_quote": "6738.832070",
+            "ask_after_quote": "2779.092150",
+            "ask_before_token_qty": "381074.6",
+            "ask_after_token_qty": "155744.2",
+            "depth_reference": "FIXED_PRE_EVENT_MID_2PCT_VERIFIED_BOOK_COVERAGE",
+            "fraction_depleted": "0.5876003258232253293114039567",
+            "visible_slippage_cost_at_before": "1.75800"
+          },
+          "tape_observed": {
+            "status": "LIVE_TRANSPORT_CONTINUOUS_NOT_EXCHANGE_AUDITED",
+            "buy_quote": "11599.096498",
+            "sell_quote": "3322.774459",
+            "quote_total": "14921.870957",
+            "buy_fraction": "0.7773218607388336229263639785",
+            "trades": 116,
+            "window_start_ms": 1797034490963,
+            "window_end_ms": 1797034580963,
+            "strict_sequence_supported": false
+          },
+          "identity_verified": false,
+          "blockers": [
+            "SYMBOL_TO_CONTRACT_IDENTITY_UNVERIFIED"
+          ]
+        }
+      ],
+      "preparation_proved": false,
+      "dex_active_quote": {
+        "status": "V3_ACTIVE_TICK_2PCT_RAW_QUOTE_ESTIMATED",
+        "pool": "0x5bd808ab85c124f99080da5f864edcb39950ede5",
+        "factory": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+        "token0": "0x55d398326f99059ff775485246999027b3197955",
+        "token1": "0x61fac5f038515572d6f42d4bcb6b581642753d50",
+        "target": "0x61fac5f038515572d6f42d4bcb6b581642753d50",
+        "quote_token": "0x55d398326f99059ff775485246999027b3197955",
+        "quote_token_decimals": 18,
+        "quote_needed_for_2pct_price_impact": "3111.547252568958783550500633",
+        "token_qty_out_before_2pct_price_impact": "131992.8403073767087481067412",
+        "token_qty_source": "PINNED_V3_FULL_INITIALIZED_TICKS_WITHIN_2PCT",
+        "onchain_liquidity_raw": "2046768834301720303225598",
+        "sqrt_price_x96": "518581015166552190142806780028",
+        "active_tick": 37577,
+        "initialized_ticks_in_band": 0,
+        "scope": "Current pool curve only; does not include other pools/CEX asks, no USD conversion, swap fees excluded; quote capacity variation alone does not prove LP withdrawal",
+        "collected_ms": 1795177718053,
+        "pinned_finalized_block": 134695150
+      },
+      "onchain_economics": {},
+      "unified_economic_evidence": {
+        "phase": "DATA_INSUFFICIENT_UNKNOWN",
+        "preparation_present": false,
+        "historical_wallet_report_status": "STALE_OR_FUTURE_MULTI_DAY_REPORT",
+        "observed_multiday_wallet_count_unknown_owners": 0,
+        "multiday_wallet_evidence": [],
+        "wallet_3d_7d_30d_net_retained_delta_token": "0",
+        "full_period_transfer_reconciled_wallets": 0,
+        "existing_verified_cex_inventory_preparation": false,
+        "onchain_short_window_cluster_unknown_owner": false,
+        "spot_ignition_observed": false,
+        "spot_windows": [],
+        "preparation_before_spot_proved_in_observation_time": false,
+        "dex_scope": {
+          "status": "NO_FRESH_SUPPORTED_V3_POOL"
+        },
+        "visible_ask_token_qty_across_observed_independent_venues_and_one_pool": null,
+        "relative_retained_balance_change_to_partial_observed_ask_depth": null,
+        "sellable_supply_denominator_complete": false,
+        "orders_cancelled_vs_consumed_exactly_known": false,
+        "price_pump_predicted_or_buy_recommended": false,
+        "evidence_uncertainty": [
+          "NO_FULL_CEX_OR_DEX_GLOBAL_SELLABLE_SUPPLY",
+          "UNKNOWN_BENEFICIAL_OWNER_AND_POSSIBLE_INTERNAL_HOPS",
+          "L2_ASK_REMOVAL_MAY_BE_CANCELS_OR_TAKER_CONSUMPTION",
+          "HISTORICAL_TX_IDS_NOT_AVAILABLE_WHEN_ARCHIVE_COVERAGE_MISSING",
+          "NO_BACKTESTED_FALSE_ALARM_RATE"
+        ]
+      },
+      "buy_signal": false,
+      "validated_future_10x": false,
+      "evidence_packet_id": "76d1393adc6348bcb7c546",
+      "evidence_packet_sha256": "e55f263e29c1a1ee020dfa73b1f4b19fbef0666fe54af7825c49883ab92b1b98",
+      "evidence_packet_schema": "radar-v2-alarm-evidence-packet-1",
+      "evidence_packet_scope": "BOUND_REAL_OBSERVATIONS_MAY_BE_PARTIAL",
+      "packet_path": "v2_state/evidence_packets/76d1393adc6348bcb7c546.json",
+      "evidence_only_not_future_10x_prediction": true,
+      "only_review_candidate": true
     }
   ],
   "last_state": {
@@ -10098,13 +10209,13 @@
     "COLLECT": "EVIDENCE_INSUFFICIENT_UNKNOWN",
     "LIGHT": "EVIDENCE_INSUFFICIENT_UNKNOWN",
     "APR": "EVIDENCE_INSUFFICIENT_UNKNOWN",
-    "IN": "EVIDENCE_INSUFFICIENT_UNKNOWN",
+    "IN": "SPOT_MARKET_IDENTITY_REVIEW_URGENT",
     "TRUST": "EVIDENCE_INSUFFICIENT_UNKNOWN",
     "B2": "EVIDENCE_INSUFFICIENT_UNKNOWN",
     "CYS": "EVIDENCE_INSUFFICIENT_UNKNOWN",
     "STBL": "EVIDENCE_INSUFFICIENT_UNKNOWN",
     "BSB": "EVIDENCE_INSUFFICIENT_UNKNOWN",
-    "AIO": "INDEPENDENT_SPOT_IGNITION_OBSERVED",
+    "AIO": "EVIDENCE_INSUFFICIENT_UNKNOWN",
     "STAR": "EVIDENCE_INSUFFICIENT_UNKNOWN",
     "LYN": "EVIDENCE_INSUFFICIENT_UNKNOWN"
   }
