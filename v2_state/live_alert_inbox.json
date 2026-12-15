@@ -1,8 +1,8 @@
 {
   "schema": "radar-v2-chatgpt-readonly-inbox-2",
-  "published_event_unix_ms": 1797241128474,
-  "generated_utc": "2026-12-14T09:38:48.474000+00:00",
-  "github_workflow_run_id": "49255515486",
+  "published_event_unix_ms": 1797318322070,
+  "generated_utc": "2026-12-15T07:05:22.070000+00:00",
+  "github_workflow_run_id": "49484105211",
   "source_kind": "LIVE_READ_ONLY_RUNNER_SNAPSHOT",
   "delivery_status": "NOT_SENT_BY_GITHUB_ACTIONS",
   "scope": "ALL_15_MONITORED_NOT_ALL_15_VERIFIED",
@@ -25,7 +25,7 @@
   "coin_states": {
     "ON": "EVIDENCE_INSUFFICIENT_UNKNOWN",
     "DOS": "EVIDENCE_INSUFFICIENT_UNKNOWN",
-    "HANA": "INDEPENDENT_SPOT_IGNITION_OBSERVED",
+    "HANA": "EVIDENCE_INSUFFICIENT_UNKNOWN",
     "COLLECT": "EVIDENCE_INSUFFICIENT_UNKNOWN",
     "LIGHT": "EVIDENCE_INSUFFICIENT_UNKNOWN",
     "APR": "EVIDENCE_INSUFFICIENT_UNKNOWN",
@@ -42,26 +42,20 @@
   "stream_markets": 34,
   "research_events_72h": [
     {
-      "event_id": "76d1393adc6348bcb7c546",
+      "event_id": "6294072bb571db50943d72",
       "evidence_packet": {
-        "id": "76d1393adc6348bcb7c546",
+        "id": "6294072bb571db50943d72",
         "status": "PACKET_VERIFIED_READY_FOR_ATOMIC_GITHUB_PUBLISH",
-        "sha256": "e55f263e29c1a1ee020dfa73b1f4b19fbef0666fe54af7825c49883ab92b1b98",
-        "url": "https://github.com/arascxe/15coin-radar-v2/blob/main/v2_state/evidence_packets/76d1393adc6348bcb7c546.json",
-        "path": "v2_state/evidence_packets/76d1393adc6348bcb7c546.json",
+        "sha256": "fd40710f1acf742d22f2bbd9e10969de354970dec1a62b81860d62e98072b9c1",
+        "url": "https://github.com/arascxe/15coin-radar-v2/blob/main/v2_state/evidence_packets/6294072bb571db50943d72.json",
+        "path": "v2_state/evidence_packets/6294072bb571db50943d72.json",
         "independent_replay_verification": {
-          "event_id": "76d1393adc6348bcb7c546",
-          "coin": "IN",
-          "status": "PARTIAL_PACKET_PROVENANCE",
+          "event_id": "6294072bb571db50943d72",
+          "coin": "HANA",
+          "status": "ALL_RECORDED_CEX_MARKET_WINDOWS_REPLAYED",
           "market_windows_in_packet": 1,
-          "market_windows_fully_independently_replayed": 0,
-          "missing_or_partial": [
-            {
-              "venue": "bitget",
-              "pair": "INUSDT",
-              "reason": "BOOK_OR_TAPE_NOT_REPLAYABLE"
-            }
-          ],
+          "market_windows_fully_independently_replayed": 1,
+          "missing_or_partial": [],
           "chain_transactions_count": 0,
           "multiday_wallet_count": 0,
           "wallet_provenance_limitations": [],
@@ -72,11 +66,11 @@
           "L2_cancellation_attribution_proven": false
         }
       },
-      "coin": "IN",
-      "state": "SPOT_MARKET_IDENTITY_REVIEW_URGENT",
-      "urgency": "UNVERIFIED_IDENTITY_REVIEW",
-      "first_observed_ms": 1797034580963,
-      "age_minutes_at_publication": 3442.5,
+      "coin": "HANA",
+      "state": "INDEPENDENT_SPOT_IGNITION_OBSERVED",
+      "urgency": "EARLY_INDEPENDENT_SPOT_EVENT",
+      "first_observed_ms": 1797241128474,
+      "age_minutes_at_publication": 1286.6,
       "evidence_only_not_10x_prediction": true,
       "verified_combined": false,
       "unified_economic_evidence": {
@@ -124,20 +118,26 @@
       ]
     },
     {
-      "event_id": "6294072bb571db50943d72",
+      "event_id": "3d19c43caafdc65dbd87c7",
       "evidence_packet": {
-        "id": "6294072bb571db50943d72",
+        "id": "3d19c43caafdc65dbd87c7",
         "status": "PACKET_VERIFIED_READY_FOR_ATOMIC_GITHUB_PUBLISH",
-        "sha256": "fd40710f1acf742d22f2bbd9e10969de354970dec1a62b81860d62e98072b9c1",
-        "url": "https://github.com/arascxe/15coin-radar-v2/blob/main/v2_state/evidence_packets/6294072bb571db50943d72.json",
-        "path": "v2_state/evidence_packets/6294072bb571db50943d72.json",
+        "sha256": "d58b6783bd76f2074e12851084383bf0f9f13e38d26dc26ff9c67236c9288b68",
+        "url": "https://github.com/arascxe/15coin-radar-v2/blob/main/v2_state/evidence_packets/3d19c43caafdc65dbd87c7.json",
+        "path": "v2_state/evidence_packets/3d19c43caafdc65dbd87c7.json",
         "independent_replay_verification": {
-          "event_id": "6294072bb571db50943d72",
-          "coin": "HANA",
-          "status": "ALL_RECORDED_CEX_MARKET_WINDOWS_REPLAYED",
+          "event_id": "3d19c43caafdc65dbd87c7",
+          "coin": "COLLECT",
+          "status": "PARTIAL_PACKET_PROVENANCE",
           "market_windows_in_packet": 1,
-          "market_windows_fully_independently_replayed": 1,
-          "missing_or_partial": [],
+          "market_windows_fully_independently_replayed": 0,
+          "missing_or_partial": [
+            {
+              "venue": "bitget",
+              "pair": "COLLECTUSDT",
+              "reason": "RECEIPT_LIST_TRUNCATED"
+            }
+          ],
           "chain_transactions_count": 0,
           "multiday_wallet_count": 0,
           "wallet_provenance_limitations": [],
@@ -148,11 +148,11 @@
           "L2_cancellation_attribution_proven": false
         }
       },
-      "coin": "HANA",
+      "coin": "COLLECT",
       "state": "INDEPENDENT_SPOT_IGNITION_OBSERVED",
       "urgency": "EARLY_INDEPENDENT_SPOT_EVENT",
-      "first_observed_ms": 1797241128474,
-      "age_minutes_at_publication": 0.0,
+      "first_observed_ms": 1797318161838,
+      "age_minutes_at_publication": 2.7,
       "evidence_only_not_10x_prediction": true,
       "verified_combined": false,
       "unified_economic_evidence": {
