@@ -1,7 +1,7 @@
 {
   "schema": "radar-v2-economic-brain-1",
-  "generated_utc": "2026-12-09T00:36:49.905520+00:00",
-  "last_run_id": "ce2470c91d644d7766",
+  "generated_utc": "2026-12-18T07:23:45.496114+00:00",
+  "last_run_id": "e7e84fc4e2ed438ab8",
   "last_run_status": "PARTIAL_OR_FAILED_SOURCE_OBSERVATIONS",
   "ready_for_automated_strong_alerts": false,
   "meaning": "preliminary observed on-chain accumulation watch; no verified whale owner or buying recommendation",
@@ -15,8 +15,8 @@
       "strong_signal": false,
       "buy_signal": false,
       "chain_cursor": 135128300,
-      "latest_chain_status": "PARTIAL",
-      "chain_head": 138242497,
+      "latest_chain_status": "ERROR",
+      "chain_head": 140023484,
       "chain_currently_complete": false,
       "verified_cex_wallet_count": 0,
       "exchange_tag_unverified_count": 5,
@@ -25,38 +25,122 @@
       "flow_event_type_counts": {},
       "largest_movements": [],
       "wallet_accumulation_candidates": [],
-      "wallet_observations_not_corrobated": [],
+      "wallet_observations_not_corrobated": [
+        {
+          "address": "0xd4acd38de8f461cba9d7f5742ca115da4ad3d96f",
+          "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
+          "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
+          "identity_confidence": "onchain_code_zero_owner_unknown",
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "493102.018701178415499233",
+          "balance_after": "587836.896636535549171716",
+          "balance_increase": "94734.877935357133672483",
+          "relative_increase_pct": "19.21",
+          "history_hours": 222.782,
+          "full_24h_baseline": true,
+          "dynamically_discovered": true,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "94734.877935357133672483"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "94734.877935357133672483"
+            },
+            "720h": {
+              "baseline_complete": false,
+              "actual_observed_hours": 661.918,
+              "balance_delta": "311317.600263908243610038"
+            }
+          },
+          "chain_interval_verified": false,
+          "transfer_net_reconciled": false,
+          "incoming_transactions": 0,
+          "net_transfer_amount": null,
+          "inbound_provenance": {
+            "unique_inflow_sources": 0,
+            "unique_inflow_blocks": 0,
+            "known_dex_inflow_transactions": 0,
+            "known_dex_inflow_share_of_amount": null,
+            "source_breadth_for_research": false,
+            "dex_dominated": false,
+            "origin_ownership_still_unverified": true
+          },
+          "evidence_txs": [],
+          "status": "NOT_CORROBORATED",
+          "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
+        }
+      ],
       "other_holder_increases_excluded": [
         {
-          "address": "0x73d8bd54f7cf5fab43fe4ef40a62d390644946db",
-          "wallet_kind": "CONTRACT_OR_PROXY_NOT_INDEPENDENT",
-          "label": "Binance Wallet Proxy",
-          "identity_confidence": "third_party_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "19701583.02443931085757921",
-          "balance_after": "19850488.831560979255157879",
-          "balance_increase": "148905.807121668397578669",
-          "relative_increase_pct": "0.76",
-          "history_hours": 54.144,
+          "address": "0x4620f5c127a6055fbebb1f71327d60ff079c9060",
+          "wallet_kind": "DEX_OR_POOL_UNVERIFIED",
+          "label": "v3 pool locator",
+          "identity_confidence": "source_mapping",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "3880000.359858266786485869",
+          "balance_after": "4292909.951451668131319984",
+          "balance_increase": "412909.591593401344834115",
+          "relative_increase_pct": "10.64",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "148905.807121668397578669"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "412909.591593401344834115"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "735671.110870568603798679"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "412909.591593401344834115"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "539289.864957230759808522"
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "1051759.429823941092861104"
+            }
+          },
+          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
+        },
+        {
+          "address": "0x73d8bd54f7cf5fab43fe4ef40a62d390644946db",
+          "wallet_kind": "CONTRACT_OR_PROXY_NOT_INDEPENDENT",
+          "label": "Binance Wallet Proxy",
+          "identity_confidence": "third_party_tag",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "19850488.831560979255157879",
+          "balance_after": "19966837.331628904734620056",
+          "balance_increase": "116348.500067925479462177",
+          "relative_increase_pct": "0.59",
+          "history_hours": 222.806,
+          "full_24h_baseline": true,
+          "dynamically_discovered": false,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "116348.500067925479462177"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "116348.500067925479462177"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "688400.603238505722285919"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
@@ -66,65 +150,31 @@
           "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
           "label": "Gate.io 5 / cold",
           "identity_confidence": "radar_label_or_external_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "0",
-          "balance_after": "13897495.094802316416315551",
-          "balance_increase": "13897495.094802316416315551",
-          "relative_increase_pct": null,
-          "history_hours": 54.144,
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "13897495.094802316416315551",
+          "balance_after": "14314206.643530604530896881",
+          "balance_increase": "416711.54872828811458133",
+          "relative_increase_pct": "3.00",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "13897495.094802316416315551"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "416711.54872828811458133"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "8002895.545486226604433317"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "416711.54872828811458133"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "66834.096143061969991726"
-            }
-          },
-          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
-        },
-        {
-          "address": "0x4982085c9e2f89f2ecb8131eca71afad896e89cb",
-          "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
-          "label": "MEXC hot (third-party tag)",
-          "identity_confidence": "third_party_entity_tag_needs_live_verification",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "292750.796336635930169439",
-          "balance_after": "294287.888989683296469437",
-          "balance_increase": "1537.092653047366299998",
-          "relative_increase_pct": "0.53",
-          "history_hours": 54.144,
-          "full_24h_baseline": true,
-          "dynamically_discovered": false,
-          "ownership_verified": false,
-          "windows": {
-            "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "1537.092653047366299998"
-            },
-            "168h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "31696.232712457076240129"
-            },
-            "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "103220.928437500212326073"
+              "actual_observed_hours": 722.979,
+              "balance_delta": "483545.644871350084573056"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
@@ -148,8 +198,8 @@
       "strong_signal": false,
       "buy_signal": false,
       "chain_cursor": 135128300,
-      "latest_chain_status": "PARTIAL",
-      "chain_head": 138242497,
+      "latest_chain_status": "ERROR",
+      "chain_head": 140023484,
       "chain_currently_complete": false,
       "verified_cex_wallet_count": 0,
       "exchange_tag_unverified_count": 4,
@@ -164,31 +214,31 @@
           "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
           "label": "Monitored EOA (unknown owner)",
           "identity_confidence": "onchain_EOA_candidate_owner_unknown",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "472.48877833179027703",
-          "balance_after": "299857.808899863397751687",
-          "balance_increase": "299385.320121531607474657",
-          "relative_increase_pct": "63363.48",
-          "history_hours": 54.144,
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "299857.808899863397751687",
+          "balance_after": "417559.711725050627208102",
+          "balance_increase": "117701.902825187229456415",
+          "relative_increase_pct": "39.25",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "299385.320121531607474657"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "117701.902825187229456415"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "298494.952926801185741484"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "117701.902825187229456415"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "162025.572424078311752412"
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "244597.209612981123380039"
             }
           },
           "chain_interval_verified": false,
@@ -213,31 +263,31 @@
           "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
           "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
           "identity_confidence": "onchain_code_zero_owner_unknown",
-          "first_block": 137810836,
-          "last_block": 138243710,
-          "balance_before": "1487.269507052629287236",
-          "balance_after": "26809.819760769598471651",
-          "balance_increase": "25322.550253716969184415",
-          "relative_increase_pct": "1702.62",
-          "history_hours": 54.136,
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "26809.819760769598471651",
+          "balance_after": "48693.437958462847087604",
+          "balance_increase": "21883.618197693248615953",
+          "relative_increase_pct": "81.63",
+          "history_hours": 222.782,
           "full_24h_baseline": true,
           "dynamically_discovered": true,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.136,
-              "balance_delta": "25322.550253716969184415"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "21883.618197693248615953"
             },
             "168h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 54.136,
-              "balance_delta": "25322.550253716969184415"
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "21883.618197693248615953"
             },
             "720h": {
               "baseline_complete": false,
-              "actual_observed_hours": 54.136,
-              "balance_delta": "25322.550253716969184415"
+              "actual_observed_hours": 276.918,
+              "balance_delta": "47206.168451410217800368"
             }
           },
           "chain_interval_verified": false,
@@ -258,35 +308,35 @@
           "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
         },
         {
-          "address": "0x789f0cd9ea6fd81c9bdc10b4c5cad643189cc23c",
+          "address": "0x4982085c9e2f89f2ecb8131eca71afad896e89cb",
           "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
           "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
           "identity_confidence": "onchain_code_zero_owner_unknown",
-          "first_block": 137810836,
-          "last_block": 138243710,
-          "balance_before": "153.099601755500504607",
-          "balance_after": "318.269601755500504607",
-          "balance_increase": "165.17",
-          "relative_increase_pct": "107.88",
-          "history_hours": 54.136,
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "66053.428529052071851909",
+          "balance_after": "77347.052515807428342699",
+          "balance_increase": "11293.62398675535649079",
+          "relative_increase_pct": "17.10",
+          "history_hours": 222.782,
           "full_24h_baseline": true,
           "dynamically_discovered": true,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.136,
-              "balance_delta": "165.17"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "11293.62398675535649079"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.052,
-              "balance_delta": "179.15"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "11293.62398675535649079"
             },
             "720h": {
               "baseline_complete": false,
-              "actual_observed_hours": 345.097,
-              "balance_delta": "-217.57960174"
+              "actual_observed_hours": 667.548,
+              "balance_delta": "-69410.545245668864832116"
             }
           },
           "chain_interval_verified": false,
@@ -311,31 +361,31 @@
           "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
           "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
           "identity_confidence": "onchain_code_zero_owner_unknown",
-          "first_block": 137810836,
-          "last_block": 138243710,
-          "balance_before": "1089.443162232946365015",
-          "balance_after": "1089.567823660648630547",
-          "balance_increase": "0.124661427702265532",
-          "relative_increase_pct": "0.01",
-          "history_hours": 54.136,
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "1089.567823660648630547",
+          "balance_after": "1114.739859057742146956",
+          "balance_increase": "25.172035397093516409",
+          "relative_increase_pct": "2.31",
+          "history_hours": 222.782,
           "full_24h_baseline": true,
           "dynamically_discovered": true,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.136,
-              "balance_delta": "0.124661427702265532"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "25.172035397093516409"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.052,
-              "balance_delta": "1.013160452125656209"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "25.172035397093516409"
             },
             "720h": {
               "baseline_complete": false,
-              "actual_observed_hours": 433.052,
-              "balance_delta": "114.708312114837189132"
+              "actual_observed_hours": 655.834,
+              "balance_delta": "139.880347511930705541"
             }
           },
           "chain_interval_verified": false,
@@ -358,35 +408,35 @@
       ],
       "other_holder_increases_excluded": [
         {
-          "address": "0x73d8bd54f7cf5fab43fe4ef40a62d390644946db",
-          "wallet_kind": "CONTRACT_OR_PROXY_NOT_INDEPENDENT",
-          "label": "Binance Wallet Proxy",
-          "identity_confidence": "third_party_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "9676058.059664841368421529",
-          "balance_after": "9854335.245904462898262183",
-          "balance_increase": "178277.186239621529840654",
-          "relative_increase_pct": "1.84",
-          "history_hours": 54.144,
+          "address": "0xcbeaad783ffd2cea125e9d9b2ec21e639d20fa59",
+          "wallet_kind": "DEX_OR_POOL_UNVERIFIED",
+          "label": "v3 pool locator",
+          "identity_confidence": "source_mapping",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "7200993.771457820164297301",
+          "balance_after": "7433235.200384190935393808",
+          "balance_increase": "232241.428926370771096507",
+          "relative_increase_pct": "3.23",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "178277.186239621529840654"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "232241.428926370771096507"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "121029.396123482591408182"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "232241.428926370771096507"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "1289807.29111187528284397"
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "4357271.925067535863535934"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
@@ -410,47 +460,47 @@
       "strong_signal": false,
       "buy_signal": false,
       "chain_cursor": 135128300,
-      "latest_chain_status": "PARTIAL",
-      "chain_head": 138242497,
+      "latest_chain_status": "ERROR",
+      "chain_head": 140023484,
       "chain_currently_complete": false,
       "verified_cex_wallet_count": 0,
       "exchange_tag_unverified_count": 4,
-      "dynamically_monitored_eoa_addresses": 9,
+      "dynamically_monitored_eoa_addresses": 10,
       "observed_events_last_5000_blocks": 0,
       "flow_event_type_counts": {},
       "largest_movements": [],
       "wallet_accumulation_candidates": [],
       "wallet_observations_not_corrobated": [
         {
-          "address": "0xb743d3f5e241b842a92cd16ded1344ba8749453e",
+          "address": "0x53f78a071d04224b8e254e243fffc6d9f2f3fa23",
           "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
           "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
           "identity_confidence": "onchain_code_zero_owner_unknown",
-          "first_block": 137551267,
-          "last_block": 137810836,
-          "balance_before": "7865638.56047563891531646",
-          "balance_after": "8180115.078893179033795701",
-          "balance_increase": "314476.518417540118479241",
-          "relative_increase_pct": "4.00",
-          "history_hours": 32.459,
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "4982907.543895932568335518",
+          "balance_after": "28336570.13897692557018742",
+          "balance_increase": "23353662.595080993001851902",
+          "relative_increase_pct": "468.68",
+          "history_hours": 222.782,
           "full_24h_baseline": true,
           "dynamically_discovered": true,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 32.459,
-              "balance_delta": "314476.518417540118479241"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "23353662.595080993001851902"
             },
             "168h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 103.933,
-              "balance_delta": "2996572.279798749787275559"
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "23353662.595080993001851902"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 103.933,
-              "balance_delta": "2996572.279798749787275559"
+              "baseline_complete": true,
+              "actual_observed_hours": 734.969,
+              "balance_delta": "17169178.368919014827368306"
             }
           },
           "chain_interval_verified": false,
@@ -520,35 +570,35 @@
           "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
         },
         {
-          "address": "0xf975e7e240c59146e67971e2aa5497f0f22441ff",
+          "address": "0x32f99cca706c320fc35d242635218e96d30437de",
           "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
           "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
           "identity_confidence": "onchain_code_zero_owner_unknown",
-          "first_block": 137226555,
-          "last_block": 137810836,
-          "balance_before": "135099.921747641383924375",
-          "balance_after": "156215.781507275638903335",
-          "balance_increase": "21115.85975963425497896",
-          "relative_increase_pct": "15.63",
-          "history_hours": 73.314,
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "381.23731631201058759",
+          "balance_after": "7270.142708619805577324",
+          "balance_increase": "6888.905392307794989734",
+          "relative_increase_pct": "1806.99",
+          "history_hours": 222.782,
           "full_24h_baseline": true,
           "dynamically_discovered": true,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 73.314,
-              "balance_delta": "21115.85975963425497896"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "6888.905392307794989734"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 196.974,
-              "balance_delta": "8019.98942053593426555"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "6888.905392307794989734"
             },
             "720h": {
               "baseline_complete": false,
-              "actual_observed_hours": 468.516,
-              "balance_delta": "14613.60675351863688451"
+              "actual_observed_hours": 661.918,
+              "balance_delta": "2870.54275987557565568"
             }
           },
           "chain_interval_verified": false,
@@ -571,35 +621,103 @@
       ],
       "other_holder_increases_excluded": [
         {
-          "address": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
-          "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
-          "label": "Gate.io 5 / cold",
-          "identity_confidence": "radar_label_or_external_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "155630373.505814364689908723",
-          "balance_after": "243414784.50344259826487608",
-          "balance_increase": "87784410.997628233574967357",
-          "relative_increase_pct": "56.41",
-          "history_hours": 54.144,
+          "address": "0x73d8bd54f7cf5fab43fe4ef40a62d390644946db",
+          "wallet_kind": "CONTRACT_OR_PROXY_NOT_INDEPENDENT",
+          "label": "Binance Wallet Proxy",
+          "identity_confidence": "third_party_tag",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "288932599.403538037527757098",
+          "balance_after": "290019399.930153501865234853",
+          "balance_increase": "1086800.526615464337477755",
+          "relative_increase_pct": "0.38",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "87784410.997628233574967357"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "1086800.526615464337477755"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "-9332668.729058738825980084"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "1086800.526615464337477755"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "-724136.551922249579424802"
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "7682768.148316056902821003"
+            }
+          },
+          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
+        },
+        {
+          "address": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+          "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
+          "label": "Gate.io 5 / cold",
+          "identity_confidence": "radar_label_or_external_tag",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "243414784.50344259826487608",
+          "balance_after": "255725342.511922746554577392",
+          "balance_increase": "12310558.008480148289701312",
+          "relative_increase_pct": "5.06",
+          "history_hours": 222.806,
+          "full_24h_baseline": true,
+          "dynamically_discovered": false,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "12310558.008480148289701312"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "12310558.008480148289701312"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "11586421.45655789871027651"
+            }
+          },
+          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
+        },
+        {
+          "address": "0xd21bc2291c1aef340f5265e257b18aa5dafed759",
+          "wallet_kind": "DEX_OR_POOL_UNVERIFIED",
+          "label": "v3 pool locator",
+          "identity_confidence": "source_mapping",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "34840013.823938976964217396",
+          "balance_after": "35365150.879746506434164665",
+          "balance_increase": "525137.055807529469947269",
+          "relative_increase_pct": "1.51",
+          "history_hours": 222.806,
+          "full_24h_baseline": true,
+          "dynamically_discovered": false,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "525137.055807529469947269"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "525137.055807529469947269"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "-4256285.626273855319662845"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
@@ -623,8 +741,8 @@
       "strong_signal": false,
       "buy_signal": false,
       "chain_cursor": 135128300,
-      "latest_chain_status": "PARTIAL",
-      "chain_head": 138242497,
+      "latest_chain_status": "ERROR",
+      "chain_head": 140023484,
       "chain_currently_complete": false,
       "verified_cex_wallet_count": 0,
       "exchange_tag_unverified_count": 6,
@@ -639,31 +757,31 @@
           "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
           "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
           "identity_confidence": "onchain_code_zero_owner_unknown",
-          "first_block": 137810836,
-          "last_block": 138243710,
-          "balance_before": "5182962.864196224230993752",
-          "balance_after": "5223313.814476753022001321",
-          "balance_increase": "40350.950280528791007569",
-          "relative_increase_pct": "0.78",
-          "history_hours": 54.136,
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "5223313.814476753022001321",
+          "balance_after": "9478358.228545390283518862",
+          "balance_increase": "4255044.414068637261517541",
+          "relative_increase_pct": "81.46",
+          "history_hours": 222.782,
           "full_24h_baseline": true,
           "dynamically_discovered": true,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.136,
-              "balance_delta": "40350.950280528791007569"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "4255044.414068637261517541"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.052,
-              "balance_delta": "-3542234.994231793260774593"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "4255044.414068637261517541"
             },
             "720h": {
               "baseline_complete": false,
-              "actual_observed_hours": 407.708,
-              "balance_delta": "5031920.167490079549924038"
+              "actual_observed_hours": 630.49,
+              "balance_delta": "9286964.581558716811441579"
             }
           },
           "chain_interval_verified": false,
@@ -688,31 +806,129 @@
           "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
           "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
           "identity_confidence": "onchain_code_zero_owner_unknown",
-          "first_block": 137810836,
-          "last_block": 138243710,
-          "balance_before": "2121.238016748617548889",
-          "balance_after": "2122.521338419776754531",
-          "balance_increase": "1.283321671159205642",
-          "relative_increase_pct": "0.06",
-          "history_hours": 54.136,
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "2122.521338419776754531",
+          "balance_after": "2305.380859969409651531",
+          "balance_increase": "182.859521549632897",
+          "relative_increase_pct": "8.62",
+          "history_hours": 222.782,
           "full_24h_baseline": true,
           "dynamically_discovered": true,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.136,
-              "balance_delta": "1.283321671159205642"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "182.859521549632897"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.052,
-              "balance_delta": "27.564051941765723721"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "182.859521549632897"
             },
             "720h": {
               "baseline_complete": false,
-              "actual_observed_hours": 429.601,
-              "balance_delta": "1222.815679883161826654"
+              "actual_observed_hours": 652.383,
+              "balance_delta": "1405.675201432794723654"
+            }
+          },
+          "chain_interval_verified": false,
+          "transfer_net_reconciled": false,
+          "incoming_transactions": 0,
+          "net_transfer_amount": null,
+          "inbound_provenance": {
+            "unique_inflow_sources": 0,
+            "unique_inflow_blocks": 0,
+            "known_dex_inflow_transactions": 0,
+            "known_dex_inflow_share_of_amount": null,
+            "source_breadth_for_research": false,
+            "dex_dominated": false,
+            "origin_ownership_still_unverified": true
+          },
+          "evidence_txs": [],
+          "status": "NOT_CORROBORATED",
+          "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
+        },
+        {
+          "address": "0xf5c4f3dc02c3fb9279495a8fef7b0741da956157",
+          "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
+          "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
+          "identity_confidence": "onchain_code_zero_owner_unknown",
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "0",
+          "balance_after": "1.026330384170364361",
+          "balance_increase": "1.026330384170364361",
+          "relative_increase_pct": null,
+          "history_hours": 222.782,
+          "full_24h_baseline": true,
+          "dynamically_discovered": true,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "1.026330384170364361"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "1.026330384170364361"
+            },
+            "720h": {
+              "baseline_complete": false,
+              "actual_observed_hours": 635.442,
+              "balance_delta": "-1086.255294563309357713"
+            }
+          },
+          "chain_interval_verified": false,
+          "transfer_net_reconciled": false,
+          "incoming_transactions": 0,
+          "net_transfer_amount": null,
+          "inbound_provenance": {
+            "unique_inflow_sources": 0,
+            "unique_inflow_blocks": 0,
+            "known_dex_inflow_transactions": 0,
+            "known_dex_inflow_share_of_amount": null,
+            "source_breadth_for_research": false,
+            "dex_dominated": false,
+            "origin_ownership_still_unverified": true
+          },
+          "evidence_txs": [],
+          "status": "NOT_CORROBORATED",
+          "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
+        },
+        {
+          "address": "0x4a4915a02ebfd6e05132ff9f622646d157b719bb",
+          "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
+          "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
+          "identity_confidence": "onchain_code_zero_owner_unknown",
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "10.851761850683",
+          "balance_after": "10.851761850703",
+          "balance_increase": "0.00000000002",
+          "relative_increase_pct": "0.00",
+          "history_hours": 222.782,
+          "full_24h_baseline": true,
+          "dynamically_discovered": true,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "0.00000000002"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "0.00000000002"
+            },
+            "720h": {
+              "baseline_complete": false,
+              "actual_observed_hours": 657.673,
+              "balance_delta": "2.317830787139"
             }
           },
           "chain_interval_verified": false,
@@ -735,35 +951,69 @@
       ],
       "other_holder_increases_excluded": [
         {
-          "address": "0xadfffc33cdc9970349cbcea3d73ec343d6ed116d",
-          "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
-          "label": "Bitget-tagged large wallet",
+          "address": "0x73d8bd54f7cf5fab43fe4ef40a62d390644946db",
+          "wallet_kind": "CONTRACT_OR_PROXY_NOT_INDEPENDENT",
+          "label": "Binance Wallet Proxy",
           "identity_confidence": "third_party_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "187929916.90050867",
-          "balance_after": "189165828.53635484",
-          "balance_increase": "1235911.63584617",
-          "relative_increase_pct": "0.66",
-          "history_hours": 54.144,
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "100004413.791426275138921102",
+          "balance_after": "102433458.691512440455061243",
+          "balance_increase": "2429044.900086165316140141",
+          "relative_increase_pct": "2.43",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "1235911.63584617"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "2429044.900086165316140141"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "17664248.54421699"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "2429044.900086165316140141"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "-2713883.05650235"
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "5403434.663058448140580267"
+            }
+          },
+          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
+        },
+        {
+          "address": "0x238a358808379702088667322f80ac48bad5e6c4",
+          "wallet_kind": "DEX_OR_POOL_UNVERIFIED",
+          "label": "PancakeSwap Infinity Vault",
+          "identity_confidence": "third_party_tag",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "31633110.915115934968258791",
+          "balance_after": "33248145.520829770117679913",
+          "balance_increase": "1615034.605713835149421122",
+          "relative_increase_pct": "5.11",
+          "history_hours": 222.806,
+          "full_24h_baseline": true,
+          "dynamically_discovered": false,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "1615034.605713835149421122"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "1615034.605713835149421122"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "-8957180.386419387724075384"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
@@ -787,8 +1037,8 @@
       "strong_signal": false,
       "buy_signal": false,
       "chain_cursor": 135128300,
-      "latest_chain_status": "PARTIAL",
-      "chain_head": 138242497,
+      "latest_chain_status": "ERROR",
+      "chain_head": 140023484,
       "chain_currently_complete": false,
       "verified_cex_wallet_count": 0,
       "exchange_tag_unverified_count": 5,
@@ -799,133 +1049,35 @@
       "wallet_accumulation_candidates": [],
       "wallet_observations_not_corrobated": [
         {
-          "address": "0x9e229b12cc9081d6a510b29ccbd6311743e277ed",
-          "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
-          "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
-          "identity_confidence": "onchain_code_zero_owner_unknown",
-          "first_block": 137226555,
-          "last_block": 137810836,
-          "balance_before": "601.147564",
-          "balance_after": "29964.220207",
-          "balance_increase": "29363.072643",
-          "relative_increase_pct": "4884.50",
-          "history_hours": 73.314,
-          "full_24h_baseline": true,
-          "dynamically_discovered": true,
-          "ownership_verified": false,
-          "windows": {
-            "24h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 73.314,
-              "balance_delta": "29363.072643"
-            },
-            "168h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 196.974,
-              "balance_delta": "4948.56343"
-            },
-            "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 358.524,
-              "balance_delta": "-11229.064425"
-            }
-          },
-          "chain_interval_verified": false,
-          "transfer_net_reconciled": false,
-          "incoming_transactions": 0,
-          "net_transfer_amount": null,
-          "inbound_provenance": {
-            "unique_inflow_sources": 0,
-            "unique_inflow_blocks": 0,
-            "known_dex_inflow_transactions": 0,
-            "known_dex_inflow_share_of_amount": null,
-            "source_breadth_for_research": false,
-            "dex_dominated": false,
-            "origin_ownership_still_unverified": true
-          },
-          "evidence_txs": [],
-          "status": "NOT_CORROBORATED",
-          "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
-        },
-        {
-          "address": "0xf975e7e240c59146e67971e2aa5497f0f22441ff",
-          "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
-          "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
-          "identity_confidence": "onchain_code_zero_owner_unknown",
-          "first_block": 137226555,
-          "last_block": 137810836,
-          "balance_before": "19645.411092",
-          "balance_after": "24034.344382",
-          "balance_increase": "4388.93329",
-          "relative_increase_pct": "22.34",
-          "history_hours": 73.314,
-          "full_24h_baseline": true,
-          "dynamically_discovered": true,
-          "ownership_verified": false,
-          "windows": {
-            "24h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 73.314,
-              "balance_delta": "4388.93329"
-            },
-            "168h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 196.974,
-              "balance_delta": "2194.044388"
-            },
-            "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 469.515,
-              "balance_delta": "-317.92816"
-            }
-          },
-          "chain_interval_verified": false,
-          "transfer_net_reconciled": false,
-          "incoming_transactions": 0,
-          "net_transfer_amount": null,
-          "inbound_provenance": {
-            "unique_inflow_sources": 0,
-            "unique_inflow_blocks": 0,
-            "known_dex_inflow_transactions": 0,
-            "known_dex_inflow_share_of_amount": null,
-            "source_breadth_for_research": false,
-            "dex_dominated": false,
-            "origin_ownership_still_unverified": true
-          },
-          "evidence_txs": [],
-          "status": "NOT_CORROBORATED",
-          "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
-        },
-        {
           "address": "0x165ac4a52fd8b523a7898d876f4d6d707c2f10fa",
           "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
           "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
           "identity_confidence": "onchain_code_zero_owner_unknown",
-          "first_block": 137810836,
-          "last_block": 138243710,
-          "balance_before": "0",
-          "balance_after": "1303.330436",
-          "balance_increase": "1303.330436",
-          "relative_increase_pct": null,
-          "history_hours": 54.136,
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "1303.330436",
+          "balance_after": "3293.256561",
+          "balance_increase": "1989.926125",
+          "relative_increase_pct": "152.68",
+          "history_hours": 222.782,
           "full_24h_baseline": true,
           "dynamically_discovered": true,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.136,
-              "balance_delta": "1303.330436"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "1989.926125"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.052,
-              "balance_delta": "-22662.211161"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "1989.926125"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 517.157,
-              "balance_delta": "-1410.75063"
+              "baseline_complete": true,
+              "actual_observed_hours": 727.263,
+              "balance_delta": "415.618807"
             }
           },
           "chain_interval_verified": false,
@@ -997,103 +1149,137 @@
       ],
       "other_holder_increases_excluded": [
         {
+          "address": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+          "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
+          "label": "Gate.io 5 / cold",
+          "identity_confidence": "radar_label_or_external_tag",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "30313426.91465",
+          "balance_after": "32992489.575351",
+          "balance_increase": "2679062.660701",
+          "relative_increase_pct": "8.84",
+          "history_hours": 222.806,
+          "full_24h_baseline": true,
+          "dynamically_discovered": false,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "2679062.660701"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "2679062.660701"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "-2100878.397379"
+            }
+          },
+          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
+        },
+        {
           "address": "0xadfffc33cdc9970349cbcea3d73ec343d6ed116d",
           "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
           "label": "Bitget-tagged large wallet",
           "identity_confidence": "third_party_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "29813322.267303",
-          "balance_after": "30071299.896696",
-          "balance_increase": "257977.629393",
-          "relative_increase_pct": "0.87",
-          "history_hours": 54.144,
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "30071299.896696",
+          "balance_after": "32848876.639307",
+          "balance_increase": "2777576.742611",
+          "relative_increase_pct": "9.24",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "257977.629393"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "2777576.742611"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "524579.150004"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "2777576.742611"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "1445721.374753"
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "4188723.318445"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
         },
         {
-          "address": "0x73d8bd54f7cf5fab43fe4ef40a62d390644946db",
-          "wallet_kind": "CONTRACT_OR_PROXY_NOT_INDEPENDENT",
-          "label": "Binance Wallet Proxy",
-          "identity_confidence": "third_party_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "10137177.435527",
-          "balance_after": "10174025.59227",
-          "balance_increase": "36848.156743",
-          "relative_increase_pct": "0.36",
-          "history_hours": 54.144,
+          "address": "0xae02717e94c9b5bae817601a49b4584f58324015",
+          "wallet_kind": "DEX_OR_POOL_UNVERIFIED",
+          "label": "v3 pool locator",
+          "identity_confidence": "source_mapping",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "4970139.213083",
+          "balance_after": "4995735.060559",
+          "balance_increase": "25595.847476",
+          "relative_increase_pct": "0.51",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "36848.156743"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "25595.847476"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "-311241.237388"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "25595.847476"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "-152982.229261"
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "52050.571684"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
         },
         {
-          "address": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
+          "address": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
           "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
-          "label": "Gate.io hot",
+          "label": "Bitget hot (radar attribution)",
           "identity_confidence": "radar_label_or_external_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "517762.344",
-          "balance_after": "4490336.44617",
-          "balance_increase": "3972574.10217",
-          "relative_increase_pct": "767.26",
-          "history_hours": 54.144,
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "367518.197445",
+          "balance_after": "436359.123525",
+          "balance_increase": "68840.92608",
+          "relative_increase_pct": "18.73",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "3972574.10217"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "68840.92608"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "429448.154802"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "68840.92608"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "3914692.539706"
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "62753.280806"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
@@ -1117,8 +1303,8 @@
       "strong_signal": false,
       "buy_signal": false,
       "chain_cursor": 135128300,
-      "latest_chain_status": "PARTIAL",
-      "chain_head": 138242497,
+      "latest_chain_status": "ERROR",
+      "chain_head": 140023484,
       "chain_currently_complete": false,
       "verified_cex_wallet_count": 0,
       "exchange_tag_unverified_count": 5,
@@ -1129,35 +1315,35 @@
       "wallet_accumulation_candidates": [],
       "wallet_observations_not_corrobated": [
         {
-          "address": "0xb743d3f5e241b842a92cd16ded1344ba8749453e",
+          "address": "0x53f78a071d04224b8e254e243fffc6d9f2f3fa23",
           "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
           "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
           "identity_confidence": "onchain_code_zero_owner_unknown",
-          "first_block": 137810836,
-          "last_block": 138243710,
-          "balance_before": "1127138.822465133877637513",
-          "balance_after": "1177685.800243616659596448",
-          "balance_increase": "50546.977778482781958935",
-          "relative_increase_pct": "4.48",
-          "history_hours": 54.136,
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "2404039.074433243590966766",
+          "balance_after": "3031551.696749755950955729",
+          "balance_increase": "627512.622316512359988963",
+          "relative_increase_pct": "26.10",
+          "history_hours": 222.782,
           "full_24h_baseline": true,
           "dynamically_discovered": true,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.136,
-              "balance_delta": "50546.977778482781958935"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "627512.622316512359988963"
             },
             "168h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 154.201,
-              "balance_delta": "903531.06737420102523922"
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "627512.622316512359988963"
             },
             "720h": {
               "baseline_complete": false,
-              "actual_observed_hours": 154.201,
-              "balance_delta": "903531.06737420102523922"
+              "actual_observed_hours": 404.834,
+              "balance_delta": "-536105.621829352680742279"
             }
           },
           "chain_interval_verified": false,
@@ -1182,31 +1368,80 @@
           "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
           "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
           "identity_confidence": "onchain_code_zero_owner_unknown",
-          "first_block": 137810836,
-          "last_block": 138243710,
-          "balance_before": "12414.870140185322877089",
-          "balance_after": "35901.141633915548235601",
-          "balance_increase": "23486.271493730225358512",
-          "relative_increase_pct": "189.18",
-          "history_hours": 54.136,
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "35901.141633915548235601",
+          "balance_after": "47048.312147701752672393",
+          "balance_increase": "11147.170513786204436792",
+          "relative_increase_pct": "31.05",
+          "history_hours": 222.782,
           "full_24h_baseline": true,
           "dynamically_discovered": true,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.136,
-              "balance_delta": "23486.271493730225358512"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "11147.170513786204436792"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.052,
-              "balance_delta": "-125975.526757233853716747"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "11147.170513786204436792"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 727.263,
+              "balance_delta": "-56548.5662378216456193"
+            }
+          },
+          "chain_interval_verified": false,
+          "transfer_net_reconciled": false,
+          "incoming_transactions": 0,
+          "net_transfer_amount": null,
+          "inbound_provenance": {
+            "unique_inflow_sources": 0,
+            "unique_inflow_blocks": 0,
+            "known_dex_inflow_transactions": 0,
+            "known_dex_inflow_share_of_amount": null,
+            "source_breadth_for_research": false,
+            "dex_dominated": false,
+            "origin_ownership_still_unverified": true
+          },
+          "evidence_txs": [],
+          "status": "NOT_CORROBORATED",
+          "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
+        },
+        {
+          "address": "0x40473f74f0975cf58fe1a3c92c71a29a9f96fddd",
+          "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
+          "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
+          "identity_confidence": "onchain_code_zero_owner_unknown",
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "15518.043999418594600686",
+          "balance_after": "22378.714538764772515513",
+          "balance_increase": "6860.670539346177914827",
+          "relative_increase_pct": "44.21",
+          "history_hours": 222.782,
+          "full_24h_baseline": true,
+          "dynamically_discovered": true,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "6860.670539346177914827"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "6860.670539346177914827"
             },
             "720h": {
               "baseline_complete": false,
-              "actual_observed_hours": 522.652,
-              "balance_delta": "-160682.592210473556515554"
+              "actual_observed_hours": 666.668,
+              "balance_delta": "-4987.633461465619292607"
             }
           },
           "chain_interval_verified": false,
@@ -1231,31 +1466,80 @@
           "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
           "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
           "identity_confidence": "onchain_code_zero_owner_unknown",
-          "first_block": 137810836,
-          "last_block": 138243710,
-          "balance_before": "16442.738929012682378609",
-          "balance_after": "16763.992862979873101321",
-          "balance_increase": "321.253933967190722712",
-          "relative_increase_pct": "1.95",
-          "history_hours": 54.136,
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "16763.992862979873101321",
+          "balance_after": "16876.286366064699754794",
+          "balance_increase": "112.293503084826653473",
+          "relative_increase_pct": "0.67",
+          "history_hours": 222.782,
           "full_24h_baseline": true,
           "dynamically_discovered": true,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.136,
-              "balance_delta": "321.253933967190722712"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "112.293503084826653473"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.052,
-              "balance_delta": "547.567606722377696124"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "112.293503084826653473"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 734.969,
+              "balance_delta": "936.608075274851210621"
+            }
+          },
+          "chain_interval_verified": false,
+          "transfer_net_reconciled": false,
+          "incoming_transactions": 0,
+          "net_transfer_amount": null,
+          "inbound_provenance": {
+            "unique_inflow_sources": 0,
+            "unique_inflow_blocks": 0,
+            "known_dex_inflow_transactions": 0,
+            "known_dex_inflow_share_of_amount": null,
+            "source_breadth_for_research": false,
+            "dex_dominated": false,
+            "origin_ownership_still_unverified": true
+          },
+          "evidence_txs": [],
+          "status": "NOT_CORROBORATED",
+          "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
+        },
+        {
+          "address": "0xc06ebbefd94032b85424d51906e2a335efae264b",
+          "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
+          "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
+          "identity_confidence": "onchain_code_zero_owner_unknown",
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "35.5",
+          "balance_after": "95.117188604613413328",
+          "balance_increase": "59.617188604613413328",
+          "relative_increase_pct": "167.94",
+          "history_hours": 222.782,
+          "full_24h_baseline": true,
+          "dynamically_discovered": true,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "59.617188604613413328"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "59.617188604613413328"
             },
             "720h": {
               "baseline_complete": false,
-              "actual_observed_hours": 522.477,
-              "balance_delta": "831.541629879190952749"
+              "actual_observed_hours": 630.49,
+              "balance_delta": "14.381171516975977103"
             }
           },
           "chain_interval_verified": false,
@@ -1278,35 +1562,35 @@
       ],
       "other_holder_increases_excluded": [
         {
-          "address": "0x73d8bd54f7cf5fab43fe4ef40a62d390644946db",
-          "wallet_kind": "CONTRACT_OR_PROXY_NOT_INDEPENDENT",
-          "label": "Binance Wallet Proxy",
+          "address": "0x238a358808379702088667322f80ac48bad5e6c4",
+          "wallet_kind": "DEX_OR_POOL_UNVERIFIED",
+          "label": "PancakeSwap Infinity Vault",
           "identity_confidence": "third_party_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "50770580.504528139907047798",
-          "balance_after": "52603369.777066468505416828",
-          "balance_increase": "1832789.27253832859836903",
-          "relative_increase_pct": "3.61",
-          "history_hours": 54.144,
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "4145126.270436625059469214",
+          "balance_after": "4581441.14803652716711513",
+          "balance_increase": "436314.877599902107645916",
+          "relative_increase_pct": "10.53",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "1832789.27253832859836903"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "436314.877599902107645916"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "-712902.913688677819793761"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "436314.877599902107645916"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "-954788.991320420668076744"
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "229497.710305089753579796"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
@@ -1330,8 +1614,8 @@
       "strong_signal": false,
       "buy_signal": false,
       "chain_cursor": 135128300,
-      "latest_chain_status": "PARTIAL",
-      "chain_head": 138242497,
+      "latest_chain_status": "ERROR",
+      "chain_head": 140023484,
       "chain_currently_complete": false,
       "verified_cex_wallet_count": 0,
       "exchange_tag_unverified_count": 5,
@@ -1347,31 +1631,31 @@
           "wallet_kind": "CONTRACT_OR_PROXY_NOT_INDEPENDENT",
           "label": "Binance Wallet Proxy",
           "identity_confidence": "third_party_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "15215359.634582960017417195",
-          "balance_after": "15589666.961215219473562351",
-          "balance_increase": "374307.326632259456145156",
-          "relative_increase_pct": "2.46",
-          "history_hours": 54.144,
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "15589666.961215219473562351",
+          "balance_after": "16164761.120764987362376242",
+          "balance_increase": "575094.159549767888813891",
+          "relative_increase_pct": "3.69",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "374307.326632259456145156"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "575094.159549767888813891"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "921070.75659208066945272"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "575094.159549767888813891"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "293261.438869469180278325"
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "994218.224972827588661725"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
@@ -1381,65 +1665,31 @@
           "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
           "label": "MEXC hot (third-party tag)",
           "identity_confidence": "third_party_entity_tag_needs_live_verification",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "638468.883262811217760899",
-          "balance_after": "723402.550990959828760895",
-          "balance_increase": "84933.667728148610999996",
-          "relative_increase_pct": "13.30",
-          "history_hours": 54.144,
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "723402.550990959828760895",
+          "balance_after": "1472313.507800694031830378",
+          "balance_increase": "748910.956809734203069483",
+          "relative_increase_pct": "103.53",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "84933.667728148610999996"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "748910.956809734203069483"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "-20258.562271851390000004"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "748910.956809734203069483"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "-396362.862271851390182792"
-            }
-          },
-          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
-        },
-        {
-          "address": "0xf09541b6bd516f3436291b399245e5e48cb14e9f",
-          "wallet_kind": "HOLDER_OWNER_UNVERIFIED",
-          "label": "owner unknown",
-          "identity_confidence": "holder_address_verified_role_unverified",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "2311345.51781458975517672",
-          "balance_after": "2892454.638444902503566273",
-          "balance_increase": "581109.120630312748389553",
-          "relative_increase_pct": "25.14",
-          "history_hours": 54.144,
-          "full_24h_baseline": true,
-          "dynamically_discovered": false,
-          "ownership_verified": false,
-          "windows": {
-            "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "581109.120630312748389553"
-            },
-            "168h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "1775041.377667801730031685"
-            },
-            "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "2462512.218948868497586324"
+              "actual_observed_hours": 722.979,
+              "balance_delta": "493336.569537882810886691"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
@@ -1462,59 +1712,58 @@
       "classification": "INSUFFICIENT_EVIDENCE_NOT_NO_PREPARATION",
       "strong_signal": false,
       "buy_signal": false,
-      "chain_cursor": 58872885,
+      "chain_cursor": 58877885,
       "latest_chain_status": "PARTIAL",
-      "chain_head": 67929041,
+      "chain_head": 71938966,
       "chain_currently_complete": false,
       "verified_cex_wallet_count": 0,
       "exchange_tag_unverified_count": 2,
       "dynamically_monitored_eoa_addresses": 29,
-      "observed_events_last_5000_blocks": 19,
+      "observed_events_last_5000_blocks": 29,
       "flow_event_type_counts": {
-        "CONTRACT_OR_PROXY_UNRESOLVED": 1,
-        "UNKNOWN_OWNER_TO_UNKNOWN_OWNER": 15,
-        "DEX_SWAP_OR_LP_UNRESOLVED": 3
+        "UNKNOWN_OWNER_TO_UNKNOWN_OWNER": 13,
+        "DEX_SWAP_OR_LP_UNRESOLVED": 16
       },
       "largest_movements": [
         {
-          "tx": "0x76ca7338f8715a1d63f7309e2c4da77c958a1a9fd3324ed129fea99459b09ffc",
-          "block": 58870316,
+          "tx": "0x21243b891993ecac625ba59a08c89dfa675f72933306f0bd449880d0be446860",
+          "block": 58873363,
           "kind": "UNKNOWN_OWNER_TO_UNKNOWN_OWNER",
-          "from": "0x41885d6b6969942fd5a6b0d32511254443874a8d",
-          "to": "0x20fe51a9229eef2cf8ad9e89d91cab9312cf3b7a",
-          "amount_raw": "297929830000000000000000"
-        },
-        {
-          "tx": "0x88e70b158038ed3078c0472b7145214958e52ed447bb6a5e08565a195c49ea14",
-          "block": 58872082,
-          "kind": "UNKNOWN_OWNER_TO_UNKNOWN_OWNER",
-          "from": "0x2b0e29f2dad15aa5b7613f1f4457b0435630cb8d",
-          "to": "0xf8cb07f55a79aa30e6a2700b1367b5b78f3ecf06",
+          "from": "0xf8cb07f55a79aa30e6a2700b1367b5b78f3ecf06",
+          "to": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
           "amount_raw": "111040701440800000000000"
         },
         {
-          "tx": "0xf733315f4ce5093093d3520c92f225bbedc06eb1019b1aa24f7c09ed00b93658",
-          "block": 58872371,
-          "kind": "UNKNOWN_OWNER_TO_UNKNOWN_OWNER",
-          "from": "0x5e83b45dd143d4c3ccfd760749692c792eb9237f",
-          "to": "0xab782bc7d4a2b306825de5a7730034f8f63ee1bc",
-          "amount_raw": "38198498067450000000000"
-        },
-        {
-          "tx": "0xc0fe6e8d3448935bf4cf277a16efc0cc26e11c6545c4dba96b5e30e9fef2cda0",
-          "block": 58870324,
-          "kind": "UNKNOWN_OWNER_TO_UNKNOWN_OWNER",
-          "from": "0x5c29b4e68a54ab093084aa6bcd376abcc8029b7b",
-          "to": "0x5e83b45dd143d4c3ccfd760749692c792eb9237f",
-          "amount_raw": "37221840420000000000000"
-        },
-        {
-          "tx": "0x8b8d5d4b70ffae7b2bd02d15ac0f0588889ef2c28af51f3165e8e0212e18e489",
-          "block": 58872076,
+          "tx": "0x0db3054ef4f40d1be6e9bda068f7c6206cee21d7905368af3debaa3c9bb4a628",
+          "block": 58876261,
           "kind": "UNKNOWN_OWNER_TO_UNKNOWN_OWNER",
           "from": "0x2b0e29f2dad15aa5b7613f1f4457b0435630cb8d",
-          "to": "0xd34c228c19ca4616ceb4ed864ebdf19640e110e9",
-          "amount_raw": "21663700000000000000000"
+          "to": "0xe4d7d7ba00aebc4a3d4f458ad70a353901d115b3",
+          "amount_raw": "63230000000000000000000"
+        },
+        {
+          "tx": "0x4adddacbd2d43e675c3e7f6c47c7fe2f87ac0d6359986a3e317f71099edddfcc",
+          "block": 58876329,
+          "kind": "UNKNOWN_OWNER_TO_UNKNOWN_OWNER",
+          "from": "0xe4d7d7ba00aebc4a3d4f458ad70a353901d115b3",
+          "to": "0x8b7c0a860c8b2997250480a338a2d050d05c80a9",
+          "amount_raw": "63230000000000000000000"
+        },
+        {
+          "tx": "0x004d93dd56817b7623c7031aab44a3000d7a1f73aa0e096cabe0495f03d0c746",
+          "block": 58876566,
+          "kind": "UNKNOWN_OWNER_TO_UNKNOWN_OWNER",
+          "from": "0x2b0e29f2dad15aa5b7613f1f4457b0435630cb8d",
+          "to": "0x708e7bad92dcd97e0ff875864c90e7b63fc1f457",
+          "amount_raw": "31181499999999996000000"
+        },
+        {
+          "tx": "0x5b68df4f8cb7053c78178d2787517dab00de7ae8aaae0ed6d301ff7884377d14",
+          "block": 58877560,
+          "kind": "UNKNOWN_OWNER_TO_UNKNOWN_OWNER",
+          "from": "0x708e7bad92dcd97e0ff875864c90e7b63fc1f457",
+          "to": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+          "amount_raw": "31181499999999996000000"
         }
       ],
       "wallet_accumulation_candidates": [],
@@ -1716,7 +1965,42 @@
           "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
         }
       ],
-      "other_holder_increases_excluded": [],
+      "other_holder_increases_excluded": [
+        {
+          "address": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+          "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
+          "label": "Radar reuses BSC label on Base",
+          "identity_confidence": "not_verified_for_base",
+          "first_block": 67928178,
+          "last_block": 71938759,
+          "balance_before": "10160360.165679869578278332",
+          "balance_after": "13709773.653167548121009208",
+          "balance_increase": "3549413.487487678542730876",
+          "relative_increase_pct": "34.93",
+          "history_hours": 222.806,
+          "full_24h_baseline": true,
+          "dynamically_discovered": false,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "3549413.487487678542730876"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "3549413.487487678542730876"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "13709773.653167548121009208"
+            }
+          },
+          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
+        }
+      ],
       "missing_evidence": [
         "CHAIN_LATEST_SCAN_PARTIAL_OR_UNKNOWN",
         "NO_VERIFIED_EXCHANGE_OWNERSHIP",
@@ -1735,8 +2019,8 @@
       "strong_signal": false,
       "buy_signal": false,
       "chain_cursor": 135128300,
-      "latest_chain_status": "PARTIAL",
-      "chain_head": 138242497,
+      "latest_chain_status": "ERROR",
+      "chain_head": 140023484,
       "chain_currently_complete": false,
       "verified_cex_wallet_count": 0,
       "exchange_tag_unverified_count": 5,
@@ -1745,38 +2029,122 @@
       "flow_event_type_counts": {},
       "largest_movements": [],
       "wallet_accumulation_candidates": [],
-      "wallet_observations_not_corrobated": [],
-      "other_holder_increases_excluded": [
+      "wallet_observations_not_corrobated": [
         {
-          "address": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
-          "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
-          "label": "Gate.io hot",
-          "identity_confidence": "radar_label_or_external_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "176982.597644792495285871",
-          "balance_after": "2990987.946862994102012375",
-          "balance_increase": "2814005.349218201606726504",
-          "relative_increase_pct": "1589.99",
-          "history_hours": 54.144,
+          "address": "0xb743d3f5e241b842a92cd16ded1344ba8749453e",
+          "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
+          "label": "Monitored EOA (unknown owner)",
+          "identity_confidence": "onchain_EOA_candidate_owner_unknown",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "2646.527729369798227039",
+          "balance_after": "117117.192497631847132103",
+          "balance_increase": "114470.664768262048905064",
+          "relative_increase_pct": "4325.32",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "2814005.349218201606726504"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "114470.664768262048905064"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "2631750.904251830536631896"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "114470.664768262048905064"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "618449.187343270151514933"
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "83627.035761185254535781"
+            }
+          },
+          "chain_interval_verified": false,
+          "transfer_net_reconciled": false,
+          "incoming_transactions": 0,
+          "net_transfer_amount": null,
+          "inbound_provenance": {
+            "unique_inflow_sources": 0,
+            "unique_inflow_blocks": 0,
+            "known_dex_inflow_transactions": 0,
+            "known_dex_inflow_share_of_amount": null,
+            "source_breadth_for_research": false,
+            "dex_dominated": false,
+            "origin_ownership_still_unverified": true
+          },
+          "evidence_txs": [],
+          "status": "NOT_CORROBORATED",
+          "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
+        }
+      ],
+      "other_holder_increases_excluded": [
+        {
+          "address": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+          "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
+          "label": "Gate.io 5 / cold",
+          "identity_confidence": "radar_label_or_external_tag",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "10256438.087715168690296781",
+          "balance_after": "14506390.135679121333517229",
+          "balance_increase": "4249952.047963952643220448",
+          "relative_increase_pct": "41.44",
+          "history_hours": 222.806,
+          "full_24h_baseline": true,
+          "dynamically_discovered": false,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "4249952.047963952643220448"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "4249952.047963952643220448"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "2192682.58455686222657487"
+            }
+          },
+          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
+        },
+        {
+          "address": "0xadfffc33cdc9970349cbcea3d73ec343d6ed116d",
+          "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
+          "label": "Bitget-tagged large wallet",
+          "identity_confidence": "third_party_tag",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "5792607.93601974",
+          "balance_after": "5974026.15821289",
+          "balance_increase": "181418.22219315",
+          "relative_increase_pct": "3.13",
+          "history_hours": 222.806,
+          "full_24h_baseline": true,
+          "dynamically_discovered": false,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "181418.22219315"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "181418.22219315"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "-832723.90066345"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
@@ -1786,31 +2154,31 @@
           "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
           "label": "Bitget hot (radar attribution)",
           "identity_confidence": "radar_label_or_external_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "1615741.983185486642",
-          "balance_after": "1729323.34550708247",
-          "balance_increase": "113581.362321595828",
-          "relative_increase_pct": "7.03",
-          "history_hours": 54.144,
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "1729323.34550708247",
+          "balance_after": "1992406.582317159393",
+          "balance_increase": "263083.236810076923",
+          "relative_increase_pct": "15.21",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "113581.362321595828"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "263083.236810076923"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "1217730.059871691877"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "263083.236810076923"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "-259328.022770702553"
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "2326.74163525851"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
@@ -1834,8 +2202,8 @@
       "strong_signal": false,
       "buy_signal": false,
       "chain_cursor": 135128300,
-      "latest_chain_status": "PARTIAL",
-      "chain_head": 138242497,
+      "latest_chain_status": "ERROR",
+      "chain_head": 140023484,
       "chain_currently_complete": false,
       "verified_cex_wallet_count": 0,
       "exchange_tag_unverified_count": 5,
@@ -1845,6 +2213,55 @@
       "largest_movements": [],
       "wallet_accumulation_candidates": [],
       "wallet_observations_not_corrobated": [
+        {
+          "address": "0x9e229b12cc9081d6a510b29ccbd6311743e277ed",
+          "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
+          "label": "Monitored EOA (unknown owner)",
+          "identity_confidence": "onchain_EOA_candidate_owner_unknown",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "5401.271854446565648451",
+          "balance_after": "100449.569618088619877495",
+          "balance_increase": "95048.297763642054229044",
+          "relative_increase_pct": "1759.74",
+          "history_hours": 222.806,
+          "full_24h_baseline": true,
+          "dynamically_discovered": false,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "95048.297763642054229044"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "95048.297763642054229044"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "-13204.529943056039532811"
+            }
+          },
+          "chain_interval_verified": false,
+          "transfer_net_reconciled": false,
+          "incoming_transactions": 0,
+          "net_transfer_amount": null,
+          "inbound_provenance": {
+            "unique_inflow_sources": 0,
+            "unique_inflow_blocks": 0,
+            "known_dex_inflow_transactions": 0,
+            "known_dex_inflow_share_of_amount": null,
+            "source_breadth_for_research": false,
+            "dex_dominated": false,
+            "origin_ownership_still_unverified": true
+          },
+          "evidence_txs": [],
+          "status": "NOT_CORROBORATED",
+          "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
+        },
         {
           "address": "0x055a3b37957bfbd3345bed9968e7e8dd56d67066",
           "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
@@ -1893,39 +2310,171 @@
           "evidence_txs": [],
           "status": "NOT_CORROBORATED",
           "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
+        },
+        {
+          "address": "0x009df3b986f4e33f82939890737df416978419a4",
+          "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
+          "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
+          "identity_confidence": "onchain_code_zero_owner_unknown",
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "996.2",
+          "balance_after": "1102.2",
+          "balance_increase": "106",
+          "relative_increase_pct": "10.64",
+          "history_hours": 222.782,
+          "full_24h_baseline": true,
+          "dynamically_discovered": true,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "106"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "106"
+            },
+            "720h": {
+              "baseline_complete": false,
+              "actual_observed_hours": 652.383,
+              "balance_delta": "214"
+            }
+          },
+          "chain_interval_verified": false,
+          "transfer_net_reconciled": false,
+          "incoming_transactions": 0,
+          "net_transfer_amount": null,
+          "inbound_provenance": {
+            "unique_inflow_sources": 0,
+            "unique_inflow_blocks": 0,
+            "known_dex_inflow_transactions": 0,
+            "known_dex_inflow_share_of_amount": null,
+            "source_breadth_for_research": false,
+            "dex_dominated": false,
+            "origin_ownership_still_unverified": true
+          },
+          "evidence_txs": [],
+          "status": "NOT_CORROBORATED",
+          "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
+        },
+        {
+          "address": "0x37032593bc9744ffdd025ca17841c9d87f61bcde",
+          "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
+          "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
+          "identity_confidence": "onchain_code_zero_owner_unknown",
+          "first_block": 137810836,
+          "last_block": 140024477,
+          "balance_before": "771.1",
+          "balance_after": "867.1",
+          "balance_increase": "96",
+          "relative_increase_pct": "12.45",
+          "history_hours": 276.918,
+          "full_24h_baseline": true,
+          "dynamically_discovered": true,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 276.918,
+              "balance_delta": "96"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 276.918,
+              "balance_delta": "96"
+            },
+            "720h": {
+              "baseline_complete": false,
+              "actual_observed_hours": 652.383,
+              "balance_delta": "186.1"
+            }
+          },
+          "chain_interval_verified": false,
+          "transfer_net_reconciled": false,
+          "incoming_transactions": 0,
+          "net_transfer_amount": null,
+          "inbound_provenance": {
+            "unique_inflow_sources": 0,
+            "unique_inflow_blocks": 0,
+            "known_dex_inflow_transactions": 0,
+            "known_dex_inflow_share_of_amount": null,
+            "source_breadth_for_research": false,
+            "dex_dominated": false,
+            "origin_ownership_still_unverified": true
+          },
+          "evidence_txs": [],
+          "status": "NOT_CORROBORATED",
+          "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
         }
       ],
       "other_holder_increases_excluded": [
         {
-          "address": "0xadfffc33cdc9970349cbcea3d73ec343d6ed116d",
-          "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
-          "label": "Bitget-tagged large wallet",
-          "identity_confidence": "third_party_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "14690984.99203385",
-          "balance_after": "14953640.33219526",
-          "balance_increase": "262655.34016141",
-          "relative_increase_pct": "1.79",
-          "history_hours": 54.144,
+          "address": "0xa509c4a077558468e809de0bd7f8a090bcf58d47",
+          "wallet_kind": "HOLDER_OWNER_UNVERIFIED",
+          "label": null,
+          "identity_confidence": "holder_only",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "64270191.848874507932038257",
+          "balance_after": "64275478.228532327932038257",
+          "balance_increase": "5286.37965782",
+          "relative_increase_pct": "0.01",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "262655.34016141"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "5286.37965782"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "1870344.62926013"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "5286.37965782"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "-3517912.90079359"
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "7128815.656737672102096123"
+            }
+          },
+          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
+        },
+        {
+          "address": "0xadfffc33cdc9970349cbcea3d73ec343d6ed116d",
+          "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
+          "label": "Bitget-tagged large wallet",
+          "identity_confidence": "third_party_tag",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "14953640.33219526",
+          "balance_after": "16233301.28373741",
+          "balance_increase": "1279660.95154215",
+          "relative_increase_pct": "8.56",
+          "history_hours": 222.806,
+          "full_24h_baseline": true,
+          "dynamically_discovered": false,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "1279660.95154215"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "1279660.95154215"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "761748.05074856"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
@@ -1935,31 +2484,31 @@
           "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
           "label": "Gate.io 5 / cold",
           "identity_confidence": "radar_label_or_external_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "0",
-          "balance_after": "17928047.274123992988384395",
-          "balance_increase": "17928047.274123992988384395",
-          "relative_increase_pct": null,
-          "history_hours": 54.144,
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "17928047.274123992988384395",
+          "balance_after": "22104368.028139812595789042",
+          "balance_increase": "4176320.754015819607404647",
+          "relative_increase_pct": "23.29",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "17928047.274123992988384395"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "4176320.754015819607404647"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "-1912880.914964488178388223"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "4176320.754015819607404647"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "5367930.418236473721705275"
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "9544251.172252293329109922"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
@@ -1969,65 +2518,31 @@
           "wallet_kind": "CONTRACT_OR_PROXY_NOT_INDEPENDENT",
           "label": "Binance Wallet Proxy",
           "identity_confidence": "third_party_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "20664138.752717926630567471",
-          "balance_after": "21483690.204800127310709606",
-          "balance_increase": "819551.452082200680142135",
-          "relative_increase_pct": "3.97",
-          "history_hours": 54.144,
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "21483690.204800127310709606",
+          "balance_after": "26313549.425170360349729963",
+          "balance_increase": "4829859.220370233039020357",
+          "relative_increase_pct": "22.48",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "819551.452082200680142135"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "4829859.220370233039020357"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "2269888.491522823344858655"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "4829859.220370233039020357"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "9537119.374859355806470814"
-            }
-          },
-          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
-        },
-        {
-          "address": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
-          "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
-          "label": "Bitget hot (radar attribution)",
-          "identity_confidence": "radar_label_or_external_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "4456414.149326868789",
-          "balance_after": "6000000.000000001236",
-          "balance_increase": "1543585.850673132447",
-          "relative_increase_pct": "34.64",
-          "history_hours": 54.144,
-          "full_24h_baseline": true,
-          "dynamically_discovered": false,
-          "ownership_verified": false,
-          "windows": {
-            "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "1543585.850673132447"
-            },
-            "168h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "278411.892068820757"
-            },
-            "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "5804849.349000236215"
+              "actual_observed_hours": 722.979,
+              "balance_delta": "14259562.249868323037242061"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
@@ -2051,8 +2566,8 @@
       "strong_signal": false,
       "buy_signal": false,
       "chain_cursor": 135128300,
-      "latest_chain_status": "PARTIAL",
-      "chain_head": 138242497,
+      "latest_chain_status": "ERROR",
+      "chain_head": 140023484,
       "chain_currently_complete": false,
       "verified_cex_wallet_count": 0,
       "exchange_tag_unverified_count": 6,
@@ -2067,31 +2582,31 @@
           "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
           "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
           "identity_confidence": "onchain_code_zero_owner_unknown",
-          "first_block": 137810836,
-          "last_block": 138243710,
-          "balance_before": "312199.51010205855",
-          "balance_after": "338508.72527994855",
-          "balance_increase": "26309.21517789",
-          "relative_increase_pct": "8.43",
-          "history_hours": 54.136,
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "338508.72527994855",
+          "balance_after": "356724.34901367855",
+          "balance_increase": "18215.62373373",
+          "relative_increase_pct": "5.38",
+          "history_hours": 222.782,
           "full_24h_baseline": true,
           "dynamically_discovered": true,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.136,
-              "balance_delta": "26309.21517789"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "18215.62373373"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.052,
-              "balance_delta": "132725.06617751"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "18215.62373373"
             },
             "720h": {
               "baseline_complete": false,
-              "actual_observed_hours": 439.136,
-              "balance_delta": "163040.07761067"
+              "actual_observed_hours": 661.918,
+              "balance_delta": "181255.7013444"
             }
           },
           "chain_interval_verified": false,
@@ -2114,103 +2629,69 @@
       ],
       "other_holder_increases_excluded": [
         {
-          "address": "0x73d8bd54f7cf5fab43fe4ef40a62d390644946db",
-          "wallet_kind": "CONTRACT_OR_PROXY_NOT_INDEPENDENT",
-          "label": "Binance Wallet Proxy",
-          "identity_confidence": "third_party_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "30256338.43538055618987603",
-          "balance_after": "31894531.695075517284007087",
-          "balance_increase": "1638193.259694961094131057",
-          "relative_increase_pct": "5.41",
-          "history_hours": 54.144,
-          "full_24h_baseline": true,
-          "dynamically_discovered": false,
-          "ownership_verified": false,
-          "windows": {
-            "24h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "1638193.259694961094131057"
-            },
-            "168h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "-891035.489371151877091825"
-            },
-            "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "1030569.525933988496264708"
-            }
-          },
-          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
-        },
-        {
-          "address": "0x53f78a071d04224b8e254e243fffc6d9f2f3fa23",
+          "address": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
           "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
-          "label": "KuCoin hot",
-          "identity_confidence": "third_party_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "11327705.606259134152256203",
-          "balance_after": "11762937.451366319624852782",
-          "balance_increase": "435231.845107185472596579",
-          "relative_increase_pct": "3.84",
-          "history_hours": 54.144,
-          "full_24h_baseline": true,
-          "dynamically_discovered": false,
-          "ownership_verified": false,
-          "windows": {
-            "24h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "435231.845107185472596579"
-            },
-            "168h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "2116485.696069018624852782"
-            },
-            "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "2415867.959199969239782469"
-            }
-          },
-          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
-        },
-        {
-          "address": "0x0d0707963952f2fba59dd06f2b425ace40b492fe",
-          "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
-          "label": "Gate.io hot",
+          "label": "Gate.io 5 / cold",
           "identity_confidence": "radar_label_or_external_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "2456405.906296813671113612",
-          "balance_after": "75361426.859068038742338683",
-          "balance_increase": "72905020.952771225071225071",
-          "relative_increase_pct": "2967.95",
-          "history_hours": 54.144,
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "54386000.441058132139944579",
+          "balance_after": "133661365.019170477598106115",
+          "balance_increase": "79275364.578112345458161536",
+          "relative_increase_pct": "145.76",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "72905020.952771225071225071"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "79275364.578112345458161536"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "72583785.663015159302605687"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "79275364.578112345458161536"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "71229194.379285743604342751"
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "21014697.120631600456924943"
+            }
+          },
+          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
+        },
+        {
+          "address": "0x7654d09b4ead2eb6119a974c74071942cc56866c",
+          "wallet_kind": "HOLDER_OWNER_UNVERIFIED",
+          "label": null,
+          "identity_confidence": "holder_only",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "14222301.701869930368698165",
+          "balance_after": "15246023.109880299899298755",
+          "balance_increase": "1023721.40801036953060059",
+          "relative_increase_pct": "7.20",
+          "history_hours": 222.806,
+          "full_24h_baseline": true,
+          "dynamically_discovered": false,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "1023721.40801036953060059"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "1023721.40801036953060059"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "786602.573874994088236628"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
@@ -2234,8 +2715,8 @@
       "strong_signal": false,
       "buy_signal": false,
       "chain_cursor": 135128300,
-      "latest_chain_status": "PARTIAL",
-      "chain_head": 138242497,
+      "latest_chain_status": "ERROR",
+      "chain_head": 140023484,
       "chain_currently_complete": false,
       "verified_cex_wallet_count": 0,
       "exchange_tag_unverified_count": 5,
@@ -2246,35 +2727,84 @@
       "wallet_accumulation_candidates": [],
       "wallet_observations_not_corrobated": [
         {
-          "address": "0x7fc8fd8bb3192e2d62a3d8d97d9a7924d4bae58b",
+          "address": "0x9e229b12cc9081d6a510b29ccbd6311743e277ed",
           "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
           "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
           "identity_confidence": "onchain_code_zero_owner_unknown",
-          "first_block": 137810836,
-          "last_block": 138243710,
-          "balance_before": "192.181819116132608723",
-          "balance_after": "432.518734374755584757",
-          "balance_increase": "240.336915258622976034",
-          "relative_increase_pct": "125.06",
-          "history_hours": 54.136,
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "28993.539253781944427705",
+          "balance_after": "65102.311092209784386435",
+          "balance_increase": "36108.77183842783995873",
+          "relative_increase_pct": "124.54",
+          "history_hours": 222.782,
           "full_24h_baseline": true,
           "dynamically_discovered": true,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.136,
-              "balance_delta": "240.336915258622976034"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "36108.77183842783995873"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.052,
-              "balance_delta": "240.652287742544170146"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "36108.77183842783995873"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 523.545,
-              "balance_delta": "289.993202361113841225"
+              "baseline_complete": true,
+              "actual_observed_hours": 734.969,
+              "balance_delta": "5930.640666009101467623"
+            }
+          },
+          "chain_interval_verified": false,
+          "transfer_net_reconciled": false,
+          "incoming_transactions": 0,
+          "net_transfer_amount": null,
+          "inbound_provenance": {
+            "unique_inflow_sources": 0,
+            "unique_inflow_blocks": 0,
+            "known_dex_inflow_transactions": 0,
+            "known_dex_inflow_share_of_amount": null,
+            "source_breadth_for_research": false,
+            "dex_dominated": false,
+            "origin_ownership_still_unverified": true
+          },
+          "evidence_txs": [],
+          "status": "NOT_CORROBORATED",
+          "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
+        },
+        {
+          "address": "0x7fc8fd8bb3192e2d62a3d8d97d9a7924d4bae58b",
+          "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
+          "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
+          "identity_confidence": "onchain_code_zero_owner_unknown",
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "432.518734374755584757",
+          "balance_after": "525.602478682484894267",
+          "balance_increase": "93.08374430772930951",
+          "relative_increase_pct": "21.52",
+          "history_hours": 222.782,
+          "full_24h_baseline": true,
+          "dynamically_discovered": true,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "93.08374430772930951"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "93.08374430772930951"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 727.263,
+              "balance_delta": "380.505331501368138086"
             }
           },
           "chain_interval_verified": false,
@@ -2301,65 +2831,31 @@
           "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
           "label": "MEXC hot",
           "identity_confidence": "third_party_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "15289.449253850482259904",
-          "balance_after": "115953.833046702247392637",
-          "balance_increase": "100664.383792851765132733",
-          "relative_increase_pct": "658.39",
-          "history_hours": 54.144,
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "115953.833046702247392637",
+          "balance_after": "310290.759447202599119442",
+          "balance_increase": "194336.926400500351726805",
+          "relative_increase_pct": "167.60",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "100664.383792851765132733"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "194336.926400500351726805"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "108585.381957571765132733"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "194336.926400500351726805"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "114461.014035558368645666"
-            }
-          },
-          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
-        },
-        {
-          "address": "0x73d8bd54f7cf5fab43fe4ef40a62d390644946db",
-          "wallet_kind": "CONTRACT_OR_PROXY_NOT_INDEPENDENT",
-          "label": "Binance Wallet Proxy",
-          "identity_confidence": "third_party_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "32154547.505626618392081307",
-          "balance_after": "33176936.159116936425241456",
-          "balance_increase": "1022388.653490318033160149",
-          "relative_increase_pct": "3.18",
-          "history_hours": 54.144,
-          "full_24h_baseline": true,
-          "dynamically_discovered": false,
-          "ownership_verified": false,
-          "windows": {
-            "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "1022388.653490318033160149"
-            },
-            "168h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "1286008.640026997844616889"
-            },
-            "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "4279214.270369670221211408"
+              "actual_observed_hours": 722.979,
+              "balance_delta": "309019.240436058720372471"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
@@ -2369,65 +2865,65 @@
           "wallet_kind": "HOLDER_OWNER_UNVERIFIED",
           "label": "owner unknown",
           "identity_confidence": "holder_address_verified_role_unverified",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "3614385.680715517996453572",
-          "balance_after": "3906001.803191987996453572",
-          "balance_increase": "291616.12247647",
-          "relative_increase_pct": "8.07",
-          "history_hours": 54.144,
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "3906001.803191987996453572",
+          "balance_after": "4349380.871798387996453572",
+          "balance_increase": "443379.0686064",
+          "relative_increase_pct": "11.35",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "291616.12247647"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "443379.0686064"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "291616.12247647"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "443379.0686064"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "291616.12247647"
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "734995.19108287"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
         },
         {
-          "address": "0xf440139a62b2b939699c5b3e09f88e40464ab9bc",
+          "address": "0x537f572e9502bd2ec5d46c7ae917992cac96474f",
           "wallet_kind": "HOLDER_OWNER_UNVERIFIED",
           "label": "owner unknown",
           "identity_confidence": "holder_address_verified_role_unverified",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "1717910.78459255546490965",
-          "balance_after": "1722928.45673955546490965",
-          "balance_increase": "5017.672147",
-          "relative_increase_pct": "0.29",
-          "history_hours": 54.144,
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "23370.96463233986766126",
+          "balance_after": "576572.7559821126696935",
+          "balance_increase": "553201.79134977280203224",
+          "relative_increase_pct": "2367.05",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "5017.672147"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "553201.79134977280203224"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "5017.672147"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "553201.79134977280203224"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "331963.83334888"
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "576458.37006836586698206"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
@@ -2451,8 +2947,8 @@
       "strong_signal": false,
       "buy_signal": false,
       "chain_cursor": 135128300,
-      "latest_chain_status": "PARTIAL",
-      "chain_head": 138242497,
+      "latest_chain_status": "ERROR",
+      "chain_head": 140023484,
       "chain_currently_complete": false,
       "verified_cex_wallet_count": 0,
       "exchange_tag_unverified_count": 5,
@@ -2461,171 +2957,140 @@
       "flow_event_type_counts": {},
       "largest_movements": [],
       "wallet_accumulation_candidates": [],
-      "wallet_observations_not_corrobated": [
-        {
-          "address": "0x0f0067cd819cb8f20bda62046daff7a2b5c88280",
-          "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
-          "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
-          "identity_confidence": "onchain_code_zero_owner_unknown",
-          "first_block": 137810836,
-          "last_block": 138243710,
-          "balance_before": "19230.282491242275712574",
-          "balance_after": "22423.220800400174567153",
-          "balance_increase": "3192.938309157898854579",
-          "relative_increase_pct": "16.60",
-          "history_hours": 54.136,
-          "full_24h_baseline": true,
-          "dynamically_discovered": true,
-          "ownership_verified": false,
-          "windows": {
-            "24h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 54.136,
-              "balance_delta": "3192.938309157898854579"
-            },
-            "168h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 182.052,
-              "balance_delta": "5283.499270213018415767"
-            },
-            "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 504.481,
-              "balance_delta": "13641.684162288394984"
-            }
-          },
-          "chain_interval_verified": false,
-          "transfer_net_reconciled": false,
-          "incoming_transactions": 0,
-          "net_transfer_amount": null,
-          "inbound_provenance": {
-            "unique_inflow_sources": 0,
-            "unique_inflow_blocks": 0,
-            "known_dex_inflow_transactions": 0,
-            "known_dex_inflow_share_of_amount": null,
-            "source_breadth_for_research": false,
-            "dex_dominated": false,
-            "origin_ownership_still_unverified": true
-          },
-          "evidence_txs": [],
-          "status": "NOT_CORROBORATED",
-          "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
-        },
-        {
-          "address": "0x91af5e41e752515cac69747c4b81f714468400e9",
-          "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
-          "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
-          "identity_confidence": "onchain_code_zero_owner_unknown",
-          "first_block": 137810836,
-          "last_block": 138243710,
-          "balance_before": "0.000000000000257929",
-          "balance_after": "0.000000000000653351",
-          "balance_increase": "0.000000000000395422",
-          "relative_increase_pct": "153.31",
-          "history_hours": 54.136,
-          "full_24h_baseline": true,
-          "dynamically_discovered": true,
-          "ownership_verified": false,
-          "windows": {
-            "24h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 54.136,
-              "balance_delta": "0.000000000000395422"
-            },
-            "168h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 182.052,
-              "balance_delta": "0.00000000000033881"
-            },
-            "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 366.153,
-              "balance_delta": "-1043.067934531839373561"
-            }
-          },
-          "chain_interval_verified": false,
-          "transfer_net_reconciled": false,
-          "incoming_transactions": 0,
-          "net_transfer_amount": null,
-          "inbound_provenance": {
-            "unique_inflow_sources": 0,
-            "unique_inflow_blocks": 0,
-            "known_dex_inflow_transactions": 0,
-            "known_dex_inflow_share_of_amount": null,
-            "source_breadth_for_research": false,
-            "dex_dominated": false,
-            "origin_ownership_still_unverified": true
-          },
-          "evidence_txs": [],
-          "status": "NOT_CORROBORATED",
-          "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
-        }
-      ],
+      "wallet_observations_not_corrobated": [],
       "other_holder_increases_excluded": [
         {
-          "address": "0x73d8bd54f7cf5fab43fe4ef40a62d390644946db",
+          "address": "0xfab38084dc933790b4f74620c2eb215c7fada58b",
           "wallet_kind": "CONTRACT_OR_PROXY_NOT_INDEPENDENT",
-          "label": "Binance Wallet Proxy",
-          "identity_confidence": "third_party_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "14525657.443192855085107168",
-          "balance_after": "14688810.595118307860081179",
-          "balance_increase": "163153.151925452774974011",
-          "relative_increase_pct": "1.12",
-          "history_hours": 54.144,
+          "label": null,
+          "identity_confidence": "contract_type_only",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "25000000",
+          "balance_after": "31250000",
+          "balance_increase": "6250000",
+          "relative_increase_pct": "25.00",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "163153.151925452774974011"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "6250000"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "-188209.482242468888978061"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "6250000"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "-881527.450161109352568772"
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "6250000"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
         },
         {
-          "address": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
-          "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
-          "label": "Bitget hot (radar attribution)",
-          "identity_confidence": "radar_label_or_external_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "1669720.696037113307",
-          "balance_after": "1953657.851939197667",
-          "balance_increase": "283937.15590208436",
-          "relative_increase_pct": "17.01",
-          "history_hours": 54.144,
+          "address": "0x216ef93e51bd6d1498bed395cebd72bef6cc9e83",
+          "wallet_kind": "CONTRACT_OR_PROXY_NOT_INDEPENDENT",
+          "label": null,
+          "identity_confidence": "contract_type_only",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "20188003.56336995",
+          "balance_after": "26917169.56336995",
+          "balance_increase": "6729166",
+          "relative_increase_pct": "33.33",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "283937.15590208436"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "6729166"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "495880.957441949206"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "6729166"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "-882673.109898005797"
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "6729166"
+            }
+          },
+          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
+        },
+        {
+          "address": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+          "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
+          "label": "Gate.io 5 / cold",
+          "identity_confidence": "radar_label_or_external_tag",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "18960977.077409014889650179",
+          "balance_after": "19905534.693815189353922227",
+          "balance_increase": "944557.616406174464272048",
+          "relative_increase_pct": "4.98",
+          "history_hours": 222.806,
+          "full_24h_baseline": true,
+          "dynamically_discovered": false,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "944557.616406174464272048"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "944557.616406174464272048"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "944557.616406174464272048"
+            }
+          },
+          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
+        },
+        {
+          "address": "0xb7c850ed5ab0dad79ee0d96ad6ea51397a8c18a1",
+          "wallet_kind": "CONTRACT_OR_PROXY_NOT_INDEPENDENT",
+          "label": null,
+          "identity_confidence": "contract_type_only",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "17500000",
+          "balance_after": "23333333",
+          "balance_increase": "5833333",
+          "relative_increase_pct": "33.33",
+          "history_hours": 222.806,
+          "full_24h_baseline": true,
+          "dynamically_discovered": false,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "5833333"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "5833333"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "5833333"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
@@ -2649,8 +3114,8 @@
       "strong_signal": false,
       "buy_signal": false,
       "chain_cursor": 135128300,
-      "latest_chain_status": "PARTIAL",
-      "chain_head": 138242497,
+      "latest_chain_status": "ERROR",
+      "chain_head": 140023484,
       "chain_currently_complete": false,
       "verified_cex_wallet_count": 0,
       "exchange_tag_unverified_count": 5,
@@ -2665,31 +3130,80 @@
           "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
           "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
           "identity_confidence": "onchain_code_zero_owner_unknown",
-          "first_block": 137810836,
-          "last_block": 138243710,
-          "balance_before": "0",
-          "balance_after": "5849.96338485015183665",
-          "balance_increase": "5849.96338485015183665",
-          "relative_increase_pct": null,
-          "history_hours": 54.136,
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "5849.96338485015183665",
+          "balance_after": "19851.258640145655311449",
+          "balance_increase": "14001.295255295503474799",
+          "relative_increase_pct": "239.34",
+          "history_hours": 222.782,
           "full_24h_baseline": true,
           "dynamically_discovered": true,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.136,
-              "balance_delta": "5849.96338485015183665"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "14001.295255295503474799"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.052,
-              "balance_delta": "-142170.285576900232604164"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "14001.295255295503474799"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 520.302,
-              "balance_delta": "-103818.967376849449043615"
+              "baseline_complete": true,
+              "actual_observed_hours": 734.969,
+              "balance_delta": "-114082.843830561137641769"
+            }
+          },
+          "chain_interval_verified": false,
+          "transfer_net_reconciled": false,
+          "incoming_transactions": 0,
+          "net_transfer_amount": null,
+          "inbound_provenance": {
+            "unique_inflow_sources": 0,
+            "unique_inflow_blocks": 0,
+            "known_dex_inflow_transactions": 0,
+            "known_dex_inflow_share_of_amount": null,
+            "source_breadth_for_research": false,
+            "dex_dominated": false,
+            "origin_ownership_still_unverified": true
+          },
+          "evidence_txs": [],
+          "status": "NOT_CORROBORATED",
+          "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
+        },
+        {
+          "address": "0xc06ebbefd94032b85424d51906e2a335efae264b",
+          "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
+          "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
+          "identity_confidence": "onchain_code_zero_owner_unknown",
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "141.619278635876596248",
+          "balance_after": "396.975777632893000524",
+          "balance_increase": "255.356498997016404276",
+          "relative_increase_pct": "180.31",
+          "history_hours": 222.782,
+          "full_24h_baseline": true,
+          "dynamically_discovered": true,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "255.356498997016404276"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "255.356498997016404276"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 734.208,
+              "balance_delta": "240.33049587635279557"
             }
           },
           "chain_interval_verified": false,
@@ -2712,69 +3226,35 @@
       ],
       "other_holder_increases_excluded": [
         {
-          "address": "0x73d8bd54f7cf5fab43fe4ef40a62d390644946db",
-          "wallet_kind": "CONTRACT_OR_PROXY_NOT_INDEPENDENT",
-          "label": "Binance Wallet Proxy",
-          "identity_confidence": "third_party_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "110141942.967423942160132145",
-          "balance_after": "112190339.944451202476296191",
-          "balance_increase": "2048396.977027260316164046",
-          "relative_increase_pct": "1.86",
-          "history_hours": 54.144,
+          "address": "0xb743d3f5e241b842a92cd16ded1344ba8749453e",
+          "wallet_kind": "HOLDER_OWNER_UNVERIFIED",
+          "label": null,
+          "identity_confidence": "holder_only",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "8796005.32561281703514972",
+          "balance_after": "9263673.152111190047298935",
+          "balance_increase": "467667.826498373012149215",
+          "relative_increase_pct": "5.32",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "2048396.977027260316164046"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "467667.826498373012149215"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "-1551380.106450853401186123"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "467667.826498373012149215"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "4350418.08769752358665514"
-            }
-          },
-          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
-        },
-        {
-          "address": "0x4982085c9e2f89f2ecb8131eca71afad896e89cb",
-          "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
-          "label": "MEXC hot",
-          "identity_confidence": "third_party_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "2448682.319641416450738068",
-          "balance_after": "3687785.273105345195669333",
-          "balance_increase": "1239102.953463928744931265",
-          "relative_increase_pct": "50.60",
-          "history_hours": 54.144,
-          "full_24h_baseline": true,
-          "dynamically_discovered": false,
-          "ownership_verified": false,
-          "windows": {
-            "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "1239102.953463928744931265"
-            },
-            "168h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "607502.697539551630931264"
-            },
-            "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "303510.349679100389588498"
+              "actual_observed_hours": 722.979,
+              "balance_delta": "-920229.62941728205829138"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
@@ -2798,8 +3278,8 @@
       "strong_signal": false,
       "buy_signal": false,
       "chain_cursor": 135128300,
-      "latest_chain_status": "PARTIAL",
-      "chain_head": 138242497,
+      "latest_chain_status": "ERROR",
+      "chain_head": 140023484,
       "chain_currently_complete": false,
       "verified_cex_wallet_count": 0,
       "exchange_tag_unverified_count": 5,
@@ -2810,133 +3290,84 @@
       "wallet_accumulation_candidates": [],
       "wallet_observations_not_corrobated": [
         {
-          "address": "0xd4acd38de8f461cba9d7f5742ca115da4ad3d96f",
-          "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
-          "label": "Monitored EOA (unknown owner)",
-          "identity_confidence": "onchain_EOA_candidate_owner_unknown",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "2889975.767047585894710671",
-          "balance_after": "3123014.832266115032062562",
-          "balance_increase": "233039.065218529137351891",
-          "relative_increase_pct": "8.06",
-          "history_hours": 54.144,
-          "full_24h_baseline": true,
-          "dynamically_discovered": false,
-          "ownership_verified": false,
-          "windows": {
-            "24h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "233039.065218529137351891"
-            },
-            "168h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "743718.24178040105355837"
-            },
-            "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "1632561.978493538897833379"
-            }
-          },
-          "chain_interval_verified": false,
-          "transfer_net_reconciled": false,
-          "incoming_transactions": 0,
-          "net_transfer_amount": null,
-          "inbound_provenance": {
-            "unique_inflow_sources": 0,
-            "unique_inflow_blocks": 0,
-            "known_dex_inflow_transactions": 0,
-            "known_dex_inflow_share_of_amount": null,
-            "source_breadth_for_research": false,
-            "dex_dominated": false,
-            "origin_ownership_still_unverified": true
-          },
-          "evidence_txs": [],
-          "status": "NOT_CORROBORATED",
-          "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
-        },
-        {
-          "address": "0xc037a180b8e0355d31ae342c23e39daea82a013e",
-          "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
-          "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
-          "identity_confidence": "onchain_code_zero_owner_unknown",
-          "first_block": 137810836,
-          "last_block": 138243710,
-          "balance_before": "1528113.488538421329059512",
-          "balance_after": "1568090.606452622897226969",
-          "balance_increase": "39977.117914201568167457",
-          "relative_increase_pct": "2.62",
-          "history_hours": 54.136,
-          "full_24h_baseline": true,
-          "dynamically_discovered": true,
-          "ownership_verified": false,
-          "windows": {
-            "24h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 54.136,
-              "balance_delta": "39977.117914201568167457"
-            },
-            "168h": {
-              "baseline_complete": true,
-              "actual_observed_hours": 182.052,
-              "balance_delta": "265960.043172753485464873"
-            },
-            "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 523.059,
-              "balance_delta": "740063.235925746575513836"
-            }
-          },
-          "chain_interval_verified": false,
-          "transfer_net_reconciled": false,
-          "incoming_transactions": 0,
-          "net_transfer_amount": null,
-          "inbound_provenance": {
-            "unique_inflow_sources": 0,
-            "unique_inflow_blocks": 0,
-            "known_dex_inflow_transactions": 0,
-            "known_dex_inflow_share_of_amount": null,
-            "source_breadth_for_research": false,
-            "dex_dominated": false,
-            "origin_ownership_still_unverified": true
-          },
-          "evidence_txs": [],
-          "status": "NOT_CORROBORATED",
-          "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
-        },
-        {
           "address": "0x7fc8fd8bb3192e2d62a3d8d97d9a7924d4bae58b",
           "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
           "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
           "identity_confidence": "onchain_code_zero_owner_unknown",
-          "first_block": 137810836,
-          "last_block": 138243710,
-          "balance_before": "44209.599199701807523976",
-          "balance_after": "44262.549858429406477",
-          "balance_increase": "52.950658727598953024",
-          "relative_increase_pct": "0.12",
-          "history_hours": 54.136,
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "44262.549858429406477",
+          "balance_after": "70759.658692898750508458",
+          "balance_increase": "26497.108834469344031458",
+          "relative_increase_pct": "59.86",
+          "history_hours": 222.782,
           "full_24h_baseline": true,
           "dynamically_discovered": true,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.136,
-              "balance_delta": "52.950658727598953024"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "26497.108834469344031458"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.052,
-              "balance_delta": "124.376491900734262766"
+              "actual_observed_hours": 222.782,
+              "balance_delta": "26497.108834469344031458"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 523.059,
-              "balance_delta": "314.839525512773973107"
+              "baseline_complete": true,
+              "actual_observed_hours": 734.969,
+              "balance_delta": "26791.242724217828976377"
+            }
+          },
+          "chain_interval_verified": false,
+          "transfer_net_reconciled": false,
+          "incoming_transactions": 0,
+          "net_transfer_amount": null,
+          "inbound_provenance": {
+            "unique_inflow_sources": 0,
+            "unique_inflow_blocks": 0,
+            "known_dex_inflow_transactions": 0,
+            "known_dex_inflow_share_of_amount": null,
+            "source_breadth_for_research": false,
+            "dex_dominated": false,
+            "origin_ownership_still_unverified": true
+          },
+          "evidence_txs": [],
+          "status": "NOT_CORROBORATED",
+          "reason": "SINGLE_SOURCE_OR_SINGLE_BLOCK_OR_INSUFFICIENT_CORROBORATION"
+        },
+        {
+          "address": "0x8e2a9d954e7c88a00d3571eeab3d5e733a309426",
+          "wallet_kind": "EOA_CANDIDATE_OWNER_UNVERIFIED",
+          "label": "DYNAMIC_EOA_CODE_VERIFIED_OWNER_UNKNOWN",
+          "identity_confidence": "onchain_code_zero_owner_unknown",
+          "first_block": 138243710,
+          "last_block": 140024477,
+          "balance_before": "1.906066092688378761",
+          "balance_after": "5011.000838794738963694",
+          "balance_increase": "5009.094772702050584933",
+          "relative_increase_pct": "262797.54",
+          "history_hours": 222.782,
+          "full_24h_baseline": true,
+          "dynamically_discovered": true,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "5009.094772702050584933"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.782,
+              "balance_delta": "5009.094772702050584933"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 727.263,
+              "balance_delta": "4945.61188433353665645"
             }
           },
           "chain_interval_verified": false,
@@ -2959,35 +3390,137 @@
       ],
       "other_holder_increases_excluded": [
         {
-          "address": "0x4982085c9e2f89f2ecb8131eca71afad896e89cb",
-          "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
-          "label": "MEXC hot",
+          "address": "0x238a358808379702088667322f80ac48bad5e6c4",
+          "wallet_kind": "DEX_OR_POOL_UNVERIFIED",
+          "label": "PancakeSwap Infinity Vault",
           "identity_confidence": "third_party_tag",
-          "first_block": 137809528,
-          "last_block": 138242464,
-          "balance_before": "11409931.982951156652587163",
-          "balance_after": "16750709.480626110612044763",
-          "balance_increase": "5340777.4976749539594576",
-          "relative_increase_pct": "46.81",
-          "history_hours": 54.144,
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "14253.193319442814868688",
+          "balance_after": "36266.574232956960577556",
+          "balance_increase": "22013.380913514145708868",
+          "relative_increase_pct": "154.45",
+          "history_hours": 222.806,
           "full_24h_baseline": true,
           "dynamically_discovered": false,
           "ownership_verified": false,
           "windows": {
             "24h": {
               "baseline_complete": true,
-              "actual_observed_hours": 54.144,
-              "balance_delta": "5340777.4976749539594576"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "22013.380913514145708868"
             },
             "168h": {
               "baseline_complete": true,
-              "actual_observed_hours": 182.068,
-              "balance_delta": "7179786.60492717740202387"
+              "actual_observed_hours": 222.806,
+              "balance_delta": "22013.380913514145708868"
             },
             "720h": {
-              "baseline_complete": false,
-              "actual_observed_hours": 525.906,
-              "balance_delta": "-6168420.909804711752639928"
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "32909.972059931503561399"
+            }
+          },
+          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
+        },
+        {
+          "address": "0x302642976506d247c7017b85ddc89e3956f96ba1",
+          "wallet_kind": "DEX_OR_POOL_UNVERIFIED",
+          "label": "v3-unverified pool locator",
+          "identity_confidence": "pool_identity_unverified",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "1407561.175006853092171506",
+          "balance_after": "1770736.132651182682649342",
+          "balance_increase": "363174.957644329590477836",
+          "relative_increase_pct": "25.80",
+          "history_hours": 222.806,
+          "full_24h_baseline": true,
+          "dynamically_discovered": false,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "363174.957644329590477836"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "363174.957644329590477836"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "162103.015327672724547162"
+            }
+          },
+          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
+        },
+        {
+          "address": "0x4982085c9e2f89f2ecb8131eca71afad896e89cb",
+          "wallet_kind": "EXCHANGE_TAG_UNVERIFIED",
+          "label": "MEXC hot",
+          "identity_confidence": "third_party_tag",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "16750709.480626110612044763",
+          "balance_after": "57436266.933552601971351247",
+          "balance_increase": "40685557.452926491359306484",
+          "relative_increase_pct": "242.89",
+          "history_hours": 222.806,
+          "full_24h_baseline": true,
+          "dynamically_discovered": false,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "40685557.452926491359306484"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "40685557.452926491359306484"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "35503157.143121779606666556"
+            }
+          },
+          "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
+        },
+        {
+          "address": "0x53f78a071d04224b8e254e243fffc6d9f2f3fa23",
+          "wallet_kind": "HOLDER_OWNER_UNVERIFIED",
+          "label": "owner unknown",
+          "identity_confidence": "holder_address_verified_role_unverified",
+          "first_block": 138242464,
+          "last_block": 140023454,
+          "balance_before": "4362627.55539148487451598",
+          "balance_after": "55844232.586391500123741271",
+          "balance_increase": "51481605.031000015249225291",
+          "relative_increase_pct": "1180.06",
+          "history_hours": 222.806,
+          "full_24h_baseline": true,
+          "dynamically_discovered": false,
+          "ownership_verified": false,
+          "windows": {
+            "24h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "51481605.031000015249225291"
+            },
+            "168h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 222.806,
+              "balance_delta": "51481605.031000015249225291"
+            },
+            "720h": {
+              "baseline_complete": true,
+              "actual_observed_hours": 722.979,
+              "balance_delta": "51004366.431000015249225291"
             }
           },
           "exclusion": "NOT_VERIFIED_INDEPENDENT_EOA"
