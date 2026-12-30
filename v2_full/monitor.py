@@ -347,7 +347,14 @@ def main(argv=None):
                         previous[sym]=st
                         continue
                     event={'coin':sym,'first_seen_ms':now,'evidence_state':st,
-                           'spot_markets':row['market_evidence'],'preparation_proved':row['preparation_proved'],
+                           'spot_markets':row['market_evidence'][:3],
+                           'inventory_proof':[{'address':x.get('address'),
+                               'txs':x.get('txs',[])[:6],
+                               'source_balance_reconciled':x.get('source_balance_reconciled'),
+                               'source_net_decrease_raw':x.get('source_net_decrease_raw'),
+                               'last_block_ms':x.get('last_block_ms')}
+                               for x in row.get('coin_inventory',{}).get('independent_recipients',[])[:4]],
+                           'preparation_proved':row['preparation_proved'],
                            'dex_active_quote':row['dex_pool'],
                            'onchain_economics':row.get('onchain_economics',{}),
                            'unified_economic_evidence':row.get('unified_economic_evidence',{}),
